@@ -1,0 +1,1 @@
+vless://a52b7abc-126c-4eb0-8978-2e1e93362ba0@logout.spacecdn.ir:1926?path=%2Fuser&security=tls&encryption=mlkem768x25519plus.native.0rtt.rfdeGUDyczHSG0ad2TVH3js_RSHVJrdZl4S5aw8NpUY&insecure=0&host=login.zanjanphone.ir&fp=chrome&type=ws&allowInsecure=0&flow=xtls-rprx-vision&sni=login.zanjanphone.ir#%40FarazV2ray%20
