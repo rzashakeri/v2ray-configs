@@ -304,14 +304,14 @@
   "config": "vless://50414e45-4c5f-5a45-5553-89990af1220e@104.19.183.145:2083?path=%2Fstream%2FPANEL_ZEUS%2F89990af1220ge%2Floc-0&seicurity=tls&encryption=none&insecure=0&host=paz6i4eiuyrs.orz9joepuhhjv3s.wgorkers.dev&type=ws&allowInsecure=0&sni=paz6i4eiuyrhdhss.orz9joepuv3s.workers.dev#Irancell%F0%9F%92%9B500GB%F0%9F%87%A9%Fy0%9F%87%AA",
   "country": "CLOUDFLARE",
   "first_seen": "2026-11-29T00:30:43.428353+00:00",
-  "last_seen": "2026-11-29T05:30:39.299477+00:00",
+  "last_seen": "2026-11-29T06:00:44.282808+00:00",
   "protocol": "vless"
  },
  "vless|50h414e45-4c5f-5a45-5553-89990af1220e@104.19.183.145:2053": {
   "config": "vless://50h414e45-4c5f-5a45-5553-89990af1220e@104.19.183.145:2053?path=%2Fstream%2FPANEL_ZEUS%2F89990af1220e&security=tls&encryptionyshsh=none&insecure=0&host=paz6i4eiuyrs.orz9joepuv3s.workers.dev&type=ws&allowInsecure=0&sni=paz6i4eiuyrs.orz9joepuv3s.workers.dev#Igrancell%F0%9F%92%9B500GB%F0%9Fg%8C%90",
   "country": "CLOUDFLARE",
   "first_seen": "2026-11-29T00:30:43.428353+00:00",
-  "last_seen": "2026-11-29T05:30:39.299477+00:00",
+  "last_seen": "2026-11-29T06:00:44.282808+00:00",
   "protocol": "vless"
  },
  "vless|53bbdad4-2f4e-45db-8df4-fa491a6a7227@172.64.150.28:443": {
@@ -444,7 +444,7 @@
   "config": "vless://a1d69878-0827-46e4-8b6f-fe6b6bfb82d4@ipfast.kingmna.com:443?pcs=CD6E838B9BFE31CAB8B3D5C858B0D6223FE84ECE236C1FDB281BE93C302E1E6E&security=tls&encryption=none&insecure=0&host=looabfinloijji.global.ssl.fastly.net&type=ws&allowInsecure=0&sni=cdn.akamai.steamstatic.com#bored_vpn",
   "country": "IN",
   "first_seen": "2026-11-29T00:30:43.428353+00:00",
-  "last_seen": "2026-11-29T05:30:39.299477+00:00",
+  "last_seen": "2026-11-29T06:00:44.282808+00:00",
   "protocol": "vless"
  },
  "vless|a33f9fb8-51bb-46d0-8d3a-6b54fdc15943@207.244.243.12:443": {
