@@ -153,13 +153,6 @@
   "last_seen": "2026-11-27T10:30:42.765023+00:00",
   "protocol": "ss"
  },
- "ss|ywvzlti1ni1ny206mtizndu2@47.91.16.50:5555": {
-  "config": "ss://YWVzLTI1Ni1nY206MTIzNDU2@47.91.16.50:5555#%40FarazV2ray%20",
-  "country": "JP",
-  "first_seen": "2026-11-26T19:00:48.261916+00:00",
-  "last_seen": "2026-11-27T02:00:44.904435+00:00",
-  "protocol": "ss"
- },
  "ss|ywvzlti1ni1ny206mtizndu2@8.209.249.205:5555": {
   "config": "ss://YWVzLTI1Ni1nY206MTIzNDU2@8.209.249.205:5555#%40FarazV2ray%20",
   "country": "JP",
@@ -209,33 +202,12 @@
   "last_seen": "2026-11-28T18:30:44.128457+00:00",
   "protocol": "trojan"
  },
- "trojan|1sum9iypsjlcoc9thsl9cg@ipfast.kingmna.com:443": {
-  "config": "trojan://1sUm9iYpsjLCOC9THsL9cg@ipfast.kingmna.com:443?pcs=CD6E838B9BFE31CAB8B3D5C858B0D6223FE84ECE236C1FDB281BE93C302E1E6E&path=/TELEGRAM-@NUFiLTER-TELEGRAM-@NUFiLTER-TELEGRAM-@NUFiLTER-TELEGRAM-@NUFiLTER-TELEGRAM-@NUFiLTER-TELEGRAM-@NUFiLTER-TELEGRAM-@NUFiLTER-TELEGRAM-@NUFiLTER&security=tls&insecure=0&host=filasi554.global.ssl.fastly.net.&type=ws&allowInsecure=0&sni=cdn.akamai.steamstatic.com#%E2%9A%A108%20%7C%20%E2%9A%A1Telegram%20%3D%20t.me%2Fex_proxies",
-  "country": "US",
-  "first_seen": "2026-11-26T01:00:42.147574+00:00",
-  "last_seen": "2026-11-27T02:00:44.904435+00:00",
-  "protocol": "trojan"
- },
  "trojan|wvh8oom9hom4koojhfjz1x5ume0av4r0@43.156.36.253:443": {
   "config": "trojan://WvH8ooM9hom4KOOJHFJz1x5umE0aV4R0@43.156.36.253:443?security=tls&sni=43.156.36.253&insecure=1&fp=&type=tcp#%F0%9F%87%B8%F0%9F%87%AC09%20%20NetFreedom0",
   "country": "SG",
   "first_seen": "2026-11-26T19:00:48.261916+00:00",
   "last_seen": "2026-11-27T19:30:39.776121+00:00",
   "protocol": "trojan"
- },
- "vless|0187e498-f2fc-4c68-b294-b040d0183029@static.124.36.245.188.clients.your-server.de:443": {
-  "config": "vless://0187e498-f2fc-4c68-b294-b040d0183029@static.124.36.245.188.clients.your-server.de:443?encrypjsjwtionhaja=none&security=tls&type=tcp&headerType=none&flow=xtls-rprx-vision&sni=static.124.36.245.188.clients.your-server.de&fp=chrome&alpn=h2%2Chttp%2F1.1#vcv2ray",
-  "country": "DE",
-  "first_seen": "2026-11-26T19:00:48.261916+00:00",
-  "last_seen": "2026-11-27T02:00:44.904435+00:00",
-  "protocol": "vless"
- },
- "vless|0187e498-f2fc-4c68-b294jk-b040d0183029@static.124.36.245.188.clients.your-server.de:443": {
-  "config": "vless://0187e498-f2fc-4c68-b294jk-b040d0183029@static.124.36.245.188.clients.your-server.de:443?encryptionhaja=none&security=tls&type=tcp&headerType=none&flow=xtls-rprx-vision&sni=static.124.36.245.188.clients.your-server.de&fp=chrome&alpn=h2%2Chttp%2F1.1#vcv2ray",
-  "country": "DE",
-  "first_seen": "2026-11-26T19:00:48.261916+00:00",
-  "last_seen": "2026-11-27T02:00:44.904435+00:00",
-  "protocol": "vless"
  },
  "vless|03fcc618-b93d-6796-6aed-8a38c975d581@66.163.113.9:443": {
   "config": "vless://03fcc618-b93d-6796-6aed-8a38c975d581@66.163.113.9:443?security=tls&encryption=none&insecure=0&headerType=none&fp=chrome&type=tcp&allowInsecure=0&sni=kuruish.org#%D8%A7%DA%AF%D9%87%20%D9%85%DB%8C%D8%AE%D9%88%D8%A7%DB%8C%20%D9%82%D8%B7%D8%B9%20%D9%86%D8%B4%DB%8C%20%D8%AC%D9%88%DB%8C%D9%86%20%D8%B4%D9%88%20%3A%20%40farsiproxy",
@@ -249,20 +221,6 @@
   "country": "DE",
   "first_seen": "2026-11-28T19:00:46.187263+00:00",
   "last_seen": "2026-11-29T00:00:50.939053+00:00",
-  "protocol": "vless"
- },
- "vless|2f12e5b5-6ce7-47ab-88b9-6110c1a3fc60@179.254.94.184:443": {
-  "config": "vless://2f12e5b5-6ce7-47ab-88b9-6110c1a3fc60@179.254.94.184:443?security=reality&encryption=none&pbk=q49v36UVMNsNION3nn-cQU6_8VwgM_psm1s5z7XVaWc&headerType=none&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=www.bing.com&sid=e6052385636f0700#%40FarazV2ray%20",
-  "country": "US",
-  "first_seen": "2026-11-26T19:00:48.261916+00:00",
-  "last_seen": "2026-11-27T02:00:44.904435+00:00",
-  "protocol": "vless"
- },
- "vless|3cd32e40-fadc-4250-ab5b-99200ed838be@static.66.253.225.46.clients.your-server.de:443": {
-  "config": "vless://3cd32e40-fadc-4250-ab5b-99200ed838be@static.66.253.225.46.clients.your-server.de:443?security=tls&flow=xtls-rprx-vision&sni=static.165.170.107.91.clients.your-server.de&fp=chrome&alpn=h2%2Chttp%2F1.1#%F0%9F%87%A9%F0%9F%87%AA%20%40NamiraConfigs",
-  "country": "DE",
-  "first_seen": "2026-11-26T19:00:48.261916+00:00",
-  "last_seen": "2026-11-27T02:00:44.904435+00:00",
   "protocol": "vless"
  },
  "vless|4201786b-d99b-4147-a5f0-20d47acddb81@150.251.143.253:443": {
@@ -346,14 +304,14 @@
   "config": "vless://50414e45-4c5f-5a45-5553-89990af1220e@104.19.183.145:2083?path=%2Fstream%2FPANEL_ZEUS%2F89990af1220ge%2Floc-0&seicurity=tls&encryption=none&insecure=0&host=paz6i4eiuyrs.orz9joepuhhjv3s.wgorkers.dev&type=ws&allowInsecure=0&sni=paz6i4eiuyrhdhss.orz9joepuv3s.workers.dev#Irancell%F0%9F%92%9B500GB%F0%9F%87%A9%Fy0%9F%87%AA",
   "country": "CLOUDFLARE",
   "first_seen": "2026-11-29T00:30:43.428353+00:00",
-  "last_seen": "2026-11-29T01:46:44.367422+00:00",
+  "last_seen": "2026-11-29T02:00:45.580492+00:00",
   "protocol": "vless"
  },
  "vless|50h414e45-4c5f-5a45-5553-89990af1220e@104.19.183.145:2053": {
   "config": "vless://50h414e45-4c5f-5a45-5553-89990af1220e@104.19.183.145:2053?path=%2Fstream%2FPANEL_ZEUS%2F89990af1220e&security=tls&encryptionyshsh=none&insecure=0&host=paz6i4eiuyrs.orz9joepuv3s.workers.dev&type=ws&allowInsecure=0&sni=paz6i4eiuyrs.orz9joepuv3s.workers.dev#Igrancell%F0%9F%92%9B500GB%F0%9Fg%8C%90",
   "country": "CLOUDFLARE",
   "first_seen": "2026-11-29T00:30:43.428353+00:00",
-  "last_seen": "2026-11-29T01:46:44.367422+00:00",
+  "last_seen": "2026-11-29T02:00:45.580492+00:00",
   "protocol": "vless"
  },
  "vless|53bbdad4-2f4e-45db-8df4-fa491a6a7227@172.64.150.28:443": {
@@ -486,7 +444,7 @@
   "config": "vless://a1d69878-0827-46e4-8b6f-fe6b6bfb82d4@ipfast.kingmna.com:443?pcs=CD6E838B9BFE31CAB8B3D5C858B0D6223FE84ECE236C1FDB281BE93C302E1E6E&security=tls&encryption=none&insecure=0&host=looabfinloijji.global.ssl.fastly.net&type=ws&allowInsecure=0&sni=cdn.akamai.steamstatic.com#bored_vpn",
   "country": "IN",
   "first_seen": "2026-11-29T00:30:43.428353+00:00",
-  "last_seen": "2026-11-29T01:46:44.367422+00:00",
+  "last_seen": "2026-11-29T02:00:45.580492+00:00",
   "protocol": "vless"
  },
  "vless|a33f9fb8-51bb-46d0-8d3a-6b54fdc15943@207.244.243.12:443": {
@@ -587,32 +545,11 @@
   "last_seen": "2026-11-28T11:00:46.266816+00:00",
   "protocol": "vless"
  },
- "vless|e4514801-0d5a-42ba-869f-39bd605aef9e@15.224.87.216:22222": {
-  "config": "vless://e4514801-0d5a-42ba-869f-39bd605aef9e@15.224.87.216:22222?encryption=none&security=none&type=tcp#(S103)🇨🇵t.me/PrivateVPNs",
-  "country": "FR",
-  "first_seen": "2026-11-26T19:00:48.261916+00:00",
-  "last_seen": "2026-11-27T02:00:44.904435+00:00",
-  "protocol": "vless"
- },
  "vless|e4514801-0d5a-42ba-869f-39bd605aef9e@18.133.68.115:22222": {
   "config": "vless://e4514801-0d5a-42ba-869f-39bd605aef9e@18.133.68.115:22222?encryption=none&security=none&type=tcp#(S101)🇬🇧t.me/PrivateVPNs",
   "country": "GB",
   "first_seen": "2026-11-27T11:00:49.221060+00:00",
   "last_seen": "2026-11-27T19:30:39.776121+00:00",
-  "protocol": "vless"
- },
- "vless|e4514801-0d5a-42ba-869f-39bd605aef9e@3.11.28.167:22222": {
-  "config": "vless://e4514801-0d5a-42ba-869f-39bd605aef9e@3.11.28.167:22222?encryption=none&security=none&type=tcp#(S101)🇬🇧t.me/PrivateVPNs",
-  "country": "GB",
-  "first_seen": "2026-11-26T19:00:48.261916+00:00",
-  "last_seen": "2026-11-27T02:00:44.904435+00:00",
-  "protocol": "vless"
- },
- "vless|e4514801-0d5a-42ba-869f-39bd605aef9e@51.24.111.18:22222": {
-  "config": "vless://e4514801-0d5a-42ba-869f-39bd605aef9e@51.24.111.18:22222?encryption=none&security=none&type=tcp#(S102)🇬🇧t.me/PrivateVPNs",
-  "country": "GB",
-  "first_seen": "2026-11-26T19:00:48.261916+00:00",
-  "last_seen": "2026-11-27T02:00:44.904435+00:00",
   "protocol": "vless"
  },
  "vless|e4514801-0d5a-42ba-869f-39bd605aef9e@51.44.53.9:22222": {
@@ -634,20 +571,6 @@
   "country": "PL",
   "first_seen": "2026-11-28T02:30:42.478878+00:00",
   "last_seen": "2026-11-28T11:00:46.266816+00:00",
-  "protocol": "vless"
- },
- "vless|e894c08a-fecc-46f5-bf03-c95d0274c79d@48.102.207.167:443": {
-  "config": "vless://e894c08a-fecc-46f5-bf03-c95d0274c79d@48.102.207.167:443?type=tcp&security=reality&flow=xtls-rprx-vision&sni=www.google.com&pbk=MZEux6K9MlKwN9dto2Mj2gGS6IJSEs229nFPh5aYwSQ&sid=32e95dff907cc876&fp=firefox#%F0%9F%87%B5%F0%9F%87%B109%20%7C%20%E2%9A%A1Telegram%20%3D%20t.me%2Fex_proxies",
-  "country": "PL",
-  "first_seen": "2026-11-26T19:00:48.261916+00:00",
-  "last_seen": "2026-11-27T02:00:44.904435+00:00",
-  "protocol": "vless"
- },
- "vless|e894c08a-fecc-46f5-bf03-c95d0274c79d@48.102.207.172:443": {
-  "config": "vless://e894c08a-fecc-46f5-bf03-c95d0274c79d@48.102.207.172:443?type=tcp&security=reality&flow=xtls-rprx-vision&sni=www.google.com&pbk=iZOSshApMLZQ_qeN8ra7h_y9ig2P5yHHiKcN_6kxNmU&sid=3a75d125d1a41392&fp=firefox#%F0%9F%87%B5%F0%9F%87%B110%20%7C%20%E2%9A%A1Telegram%20%3D%20t.me%2Fex_proxies",
-  "country": "PL",
-  "first_seen": "2026-11-26T19:00:48.261916+00:00",
-  "last_seen": "2026-11-27T02:00:44.904435+00:00",
   "protocol": "vless"
  },
  "vless|e894c08a-fecc-46f5-bf03-c95d0274c79d@83.143.112.79:443": {
@@ -683,13 +606,6 @@
   "country": "CA",
   "first_seen": "2026-11-27T20:00:45.844395+00:00",
   "last_seen": "2026-11-29T00:00:50.939053+00:00",
-  "protocol": "vmess"
- },
- "vmess|169.197.142.22|f8c8dc3d-0d37-46b0-8b34-a7232882fcfe|18000": {
-  "config": "vmess://eyJhZGQiOiIxNjkuMTk3LjE0Mi4yMiIsImFpZCI6IjAiLCJhbHBuIjoiIiwiZnAiOiIiLCJob3N0IjoiIiwiaWQiOiJmOGM4ZGMzZC0wZDM3LTQ2YjAtOGIzNC1hNzIzMjg4MmZjZmUiLCJpbnNlY3VyZSI6IjAiLCJuZXQiOiJ0Y3AiLCJwYXRoIjoiIiwicGNzIjoiIiwicG9ydCI6IjE4MDAwIiwicHMiOiJARmFyYXpWMnJheSAiLCJzY3kiOiJhdXRvIiwic25pIjoiIiwidGxzIjoiIiwidHlwZSI6Im5vbmUiLCJ2IjoiMiIsInZjbiI6IiJ9",
-  "country": "US",
-  "first_seen": "2026-11-25T06:00:44.559982+00:00",
-  "last_seen": "2026-11-27T02:00:44.904435+00:00",
   "protocol": "vmess"
  },
  "vmess|67.220.85.46|f8c8dc3d-0d37-46b0-8b34-a7232882fcfe|18000": {
