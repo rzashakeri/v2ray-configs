@@ -1,11 +1,4 @@
 {
- "ss|cmm0lw1kntoxngzguhjizxpfm0hewnpztu9yng@98.98.79.198:8080": {
-  "config": "ss://cmM0LW1kNToxNGZGUHJiZXpFM0hEWnpzTU9yNg@98.98.79.198:8080#%E2%9A%A105%20%7C%20%E2%9A%A1Telegram%20%3D%20t.me%2Fex_proxies",
-  "country": "US",
-  "first_seen": "2026-11-26T19:00:48.261916+00:00",
-  "last_seen": "2026-11-27T01:30:38.600954+00:00",
-  "protocol": "ss"
- },
  "ss|mjaymi1ibgfrztmty2hhy2hhmjatcg9setezmdu6ohlpm0fov2vmdxvhczfsuktyrunrqtfgrwh4bfdgvjjwcffny0jhwm81wt0@3.70.132.223:443": {
   "config": "ss://MjAyMi1ibGFrZTMtY2hhY2hhMjAtcG9seTEzMDU6OHlPM0FOV2VmdXVHczFsUktYRUNRQTFGRWh4bFdGVjJwcFFNY0JhWm81WT0@3.70.132.223:443#%F0%9F%9A%80%40flyv2ray",
   "country": "DE",
@@ -353,14 +346,14 @@
   "config": "vless://50414e45-4c5f-5a45-5553-89990af1220e@104.19.183.145:2083?path=%2Fstream%2FPANEL_ZEUS%2F89990af1220ge%2Floc-0&seicurity=tls&encryption=none&insecure=0&host=paz6i4eiuyrs.orz9joepuhhjv3s.wgorkers.dev&type=ws&allowInsecure=0&sni=paz6i4eiuyrhdhss.orz9joepuv3s.workers.dev#Irancell%F0%9F%92%9B500GB%F0%9F%87%A9%Fy0%9F%87%AA",
   "country": "CLOUDFLARE",
   "first_seen": "2026-11-29T00:30:43.428353+00:00",
-  "last_seen": "2026-11-29T01:00:43.508720+00:00",
+  "last_seen": "2026-11-29T01:30:40.179994+00:00",
   "protocol": "vless"
  },
  "vless|50h414e45-4c5f-5a45-5553-89990af1220e@104.19.183.145:2053": {
   "config": "vless://50h414e45-4c5f-5a45-5553-89990af1220e@104.19.183.145:2053?path=%2Fstream%2FPANEL_ZEUS%2F89990af1220e&security=tls&encryptionyshsh=none&insecure=0&host=paz6i4eiuyrs.orz9joepuv3s.workers.dev&type=ws&allowInsecure=0&sni=paz6i4eiuyrs.orz9joepuv3s.workers.dev#Igrancell%F0%9F%92%9B500GB%F0%9Fg%8C%90",
   "country": "CLOUDFLARE",
   "first_seen": "2026-11-29T00:30:43.428353+00:00",
-  "last_seen": "2026-11-29T01:00:43.508720+00:00",
+  "last_seen": "2026-11-29T01:30:40.179994+00:00",
   "protocol": "vless"
  },
  "vless|53bbdad4-2f4e-45db-8df4-fa491a6a7227@172.64.150.28:443": {
@@ -493,7 +486,7 @@
   "config": "vless://a1d69878-0827-46e4-8b6f-fe6b6bfb82d4@ipfast.kingmna.com:443?pcs=CD6E838B9BFE31CAB8B3D5C858B0D6223FE84ECE236C1FDB281BE93C302E1E6E&security=tls&encryption=none&insecure=0&host=looabfinloijji.global.ssl.fastly.net&type=ws&allowInsecure=0&sni=cdn.akamai.steamstatic.com#bored_vpn",
   "country": "IN",
   "first_seen": "2026-11-29T00:30:43.428353+00:00",
-  "last_seen": "2026-11-29T01:00:43.508720+00:00",
+  "last_seen": "2026-11-29T01:30:40.179994+00:00",
   "protocol": "vless"
  },
  "vless|a33f9fb8-51bb-46d0-8d3a-6b54fdc15943@207.244.243.12:443": {
