@@ -1,2 +1,0 @@
-vless://a184841a-15ac-49c1-a8b2-43a3867cd202@45.145.56.39:443?fp=firefox&security=tls&sni=de.omgcloud.ru&type=grpc#%F0%9F%87%A9%F0%9F%87%AA%20%40NamiraConfigs
-vless://f121ffc8-f6dc-4728-a871-a05e3f9cf8c5@196.240.125.246:8443?flow=xtls-rprx-vision&security=tls&sni=api-v1-6b09ce88.vmagnum.win&alpn=h2&fp=firefox#%F0%9F%87%B3%F0%9F%87%B1%20%40NamiraConfigs

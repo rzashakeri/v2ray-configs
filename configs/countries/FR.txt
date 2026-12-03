@@ -1,3 +1,1 @@
 vless://e4514801-0d5a-42ba-869f-39bd605aef9e@15.224.229.184:22222?encryption=none&security=none&type=tcp#(S104)🇨🇵t.me/PrivateVPNs
-ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTptZmhxMWtkc3V5eTU1aW5x@51.77.144.182:8080#Channel%3A%20%40V2RAYVlP%2019
-vless://f5c47e9c-914a-4a91-a81e-a5a77bc10fc1@ov-france1.09vpn.com:80?path=%2Fvless%2F&security=none&encryption=none&host=ov-france1.09vpn.com&type=ws#Channel%3A%20%40V2RAYVlP%2023
