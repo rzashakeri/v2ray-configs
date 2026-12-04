@@ -1,0 +1,1 @@
+vless://918107a6-0f85-4081-b059-9a6cf87fae41@fl.sorixset.ir:443?security=tls&encryption=none&insecure=0&host=%2F%3FTelegram---PLANB_NET---PLANB_NET---PLANB_NET---PLANB_NET&headerType=none&fp=safari&type=tcp&allowInsecure=0&sni=pakar.sorixset.ir#%40flyv2ray
