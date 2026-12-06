@@ -248,7 +248,7 @@
   "config": "vless://80256d6f-7cd3-4a3a-8df6-2981e52551dc@91.107.185.86:16893?security=reality&pbk=dpmXAfLC6-Sf6cPjkQKGx_NliRQRFZ_oUiiPA5ALW0I&host=%2F%3FTELEGRAM---MARAMBASHI---MARAMBASHI---MARAMBASHI---MARAMBASHI&fp=chrome&sni=play.google.com&sid=849711f2b99d1176",
   "country": "DE",
   "first_seen": "2026-12-06T02:30:36.934567+00:00",
-  "last_seen": "2026-12-06T06:00:46.625934+00:00",
+  "last_seen": "2026-12-06T06:30:37.951586+00:00",
   "protocol": "vless"
  },
  "vless|848b0a4c-7e15-4a35-83e9-66f9476add79@grw2.sublinkplas.ir:64361": {
@@ -304,7 +304,7 @@
   "config": "vless://ad295072-0049-4981-a9aa-6314c43e87e5@n4.fernstatic.com:443?type=xhttp&security=reality&sni=n4.fernstatic.com&fp=firefox&pbk=0MSoevDfxrS1SB5IVdzFT2sMmicWY3Q1FjgZWbqsvXo&sid=3b1a6acf74e481e7&mode=auto#%F0%9F%87%B3%F0%9F%87%B1%20%40NamiraConfigs",
   "country": "AE",
   "first_seen": "2026-12-06T02:30:36.934567+00:00",
-  "last_seen": "2026-12-06T06:00:46.625934+00:00",
+  "last_seen": "2026-12-06T06:30:37.951586+00:00",
   "protocol": "vless"
  },
  "vless|b59f2a1e-e9a0-4faf-b04f-196a3ddabff3@waw.projectcube.tech:8443": {
@@ -318,7 +318,7 @@
   "config": "vless://bd6c11e0-0233-4fb1-ba97-8d5f16d7155f@104.17.145.145:2083?security=tls&type=ws&host=site.check-looks.space&sni=site.check-looks.space&fp=chrome#%F0%9F%87%A9%F0%9F%87%AA%20%40NamiraConfigs",
   "country": "CLOUDFLARE",
   "first_seen": "2026-12-06T02:30:36.934567+00:00",
-  "last_seen": "2026-12-06T06:00:46.625934+00:00",
+  "last_seen": "2026-12-06T06:30:37.951586+00:00",
   "protocol": "vless"
  },
  "vless|c23c9520-ae93-4380-8328-921fd7bedc5f@45.145.56.45:443": {
@@ -339,7 +339,7 @@
   "config": "vless://cda0862a-0f87-4be9-8ed8-1d0c9e382839@164.37.224.246:443?host=fc82dfx.nl8.h1clayd.click&mode=auto&path=/0616f2d729aa&pbk=dtO7khFLUkpFDQOtNzo4Th4hJKLoPSY2VtD_9k4Hgiw&security=reality&sid=7b2b1a14a6e0630d&sni=fc82dfx.nl8.h1clayd.click&type=xhttp",
   "country": "NL",
   "first_seen": "2026-12-06T02:30:36.934567+00:00",
-  "last_seen": "2026-12-06T06:00:46.625934+00:00",
+  "last_seen": "2026-12-06T06:30:37.951586+00:00",
   "protocol": "vless"
  },
  "vless|d334f75a-7106-4a46-a905-9ce995f72f67@bottel-cqmczqva-amoozeshpasoor1-crypto.cloady.io:443": {
