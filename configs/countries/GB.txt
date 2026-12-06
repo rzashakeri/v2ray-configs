@@ -3,8 +3,3 @@ vless://e4514801-0d5a-42ba-869f-39bd605aef9e@13.43.52.201:22222?encryption=none&
 vless://e4514801-0d5a-42ba-869f-39bd605aef9e@35.179.213.4:22222?encryption=none&security=none&type=tcp#(S102)🇬🇧t.me/PrivateVPNs
 ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTprMWRCT21PQjRvcWk3VW1wMzdhMWJR@82.38.31.191:8080#%20
 vless://96c05d38-f509-4968-8970-4a11918983ec@132.243.167.204:8443?mode=gun&security=reality&pbk=IjBXHXzQqi_g7x3OPTVkoCRnne4SHm4WMWtWpDOk0ks&fp=firefox&type=grpc&serviceName=api&sni=chatgpt.com#%F0%9F%87%A8%F0%9F%87%AD%20%40NamiraConfigs
-vless://d334f75a-7106-4a46-a905-9ce995f72f67@bottel-cqmczqva-amoozeshpasoor1-crypto.cloady.io:443?path=%2Fjx-a787yzm60v98v7%3Fed%3D2560&security=tls&alpn=http%2F1.1&encryption=none&insecure=0&host=bottel-cqmczqva-amoozeshpasoor1-crypto.cloady.io&fp=chrome&type=ws&allowInsecure=0#%D8%A7%DA%AF%D9%87%20%D9%85%DB%8C%D8%AE%D9%88%D8%A7%DB%8C%20%D9%82%D8%B7%D8%B9%20%D9%86%D8%B4%DB%8C%20%D8%AC%D9%88%DB%8C%D9%86%20%D8%B4%D9%88%20%3A%20%40farsiproxy
-ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTprMWRCT21PQjRvcWk3VW1wMzdhMWJR@82.38.31.192:8080#%40FarazV2ray%20
-ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTprMWRCT21PQjRvcWk3VW1wMzdhMWJR@82.38.31.203:8080#%40FarazV2ray%20
-ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpvWklvQTY5UTh5aGNRVjhrYTNQYTNB@82.38.31.61:8080#%40FarazV2ray%20
-ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@198.244.201.129:19999#%D8%A7%DA%AF%D9%87%20%D9%85%DB%8C%D8%AE%D9%88%D8%A7%DB%8C%20%D9%82%D8%B7%D8%B9%20%D9%86%D8%B4%DB%8C%20%D8%AC%D9%88%DB%8C%D9%86%20%D8%B4%D9%88%20%3A%20%40farsiproxy
