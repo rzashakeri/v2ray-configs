@@ -1,15 +1,15 @@
 {
-  "updated_at_utc": "2026-12-07T20:30:39.267080+00:00",
+  "updated_at_utc": "2026-12-07T21:00:45.675760+00:00",
   "channels": [
     "persianvpnhub"
   ],
   "retention_hours": 48,
-  "pruned_this_run": 0,
-  "total": 79,
+  "pruned_this_run": 2,
+  "total": 77,
   "by_protocol": {
     "ss": 28,
-    "trojan": 2,
-    "vless": 40,
+    "trojan": 1,
+    "vless": 39,
     "vmess": 9
   },
   "by_country": {
@@ -21,7 +21,7 @@
     "DE": 14,
     "ES": 1,
     "FI": 1,
-    "FR": 6,
+    "FR": 4,
     "GB": 20,
     "IE": 1,
     "IR": 5,

@@ -1,2 +1,1 @@
 trojan://5GLNLmNZFM@159.194.246.98:2095?security=tls&sni=159.194.246.98#%F0%9F%8C%9F%20%40MTproxy22_v2ray
-trojan://b6d1846b54144bab928b65abea9e6e16@panel.jeprost.ir:2097?fp=chrome&pbk=9iN1Ontpn1AO02bWXZI_jiz1cKny96WvXP40XIPdKD4&security=reality&sid=eefead4ae76096&sni=dl.google.com&spx=%2F9324b3642f4f11c#%F0%9F%87%AB%F0%9F%87%B7%20%40NamiraConfigs
