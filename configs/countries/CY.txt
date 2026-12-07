@@ -1,1 +1,0 @@
-vless://254c0d38-c3b3-46cc-879b-b16191c1a7fb@45.15.186.177:23545?encryption=none&flow=xtls-rprx-vision&security=reality&sni=fi-1.udpstream.shop&fp=firefox&pbk=IZ9HnoNBZDB0e15eA-_Ve7N6nuilZ_vR-4RzMcSgBV0&sid=4c9499e6fc251e0c&type=tcp&headerType=none#%E2%9C%85%D9%81%D9%82%D8%B7%20%DA%AF%DB%8C%DA%AF%DB%8C%203%20%D9%87%D8%B2%D8%A7%D8%B1%E2%9C%85
