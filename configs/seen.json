@@ -223,13 +223,6 @@
   "last_seen": "2026-12-07T09:00:56.423342+00:00",
   "protocol": "ss"
  },
- "trojan|5glnlmnzfm@159.194.246.98:2095": {
-  "config": "trojan://5GLNLmNZFM@159.194.246.98:2095?security=tls&sni=159.194.246.98#%F0%9F%8C%9F%20%40MTproxy22_v2ray",
-  "country": "RU",
-  "first_seen": "2026-12-06T19:00:48.800534+00:00",
-  "last_seen": "2026-12-06T19:00:48.800534+00:00",
-  "protocol": "trojan"
- },
  "vless|04ba4261-bdc7-4366-a685-6f28e7ecf721@filmroom.marmeliones.ru:443": {
   "config": "vless://04ba4261-bdc7-4366-a685-6f28e7ecf721@filmroom.marmeliones.ru:443?mode=gun&security=reality&pbk=BLnS9-q55AL4CYjiJ2X9ZceULd8zgGt8TbTnNbsJdzM&fp=firefox&type=grpc&serviceName=simplegrpc&sni=filmroom.marmeliones.ru&sid=c196d05857086df5#%40NamiraConfigs",
   "country": "NL",
@@ -277,13 +270,6 @@
   "country": "US",
   "first_seen": "2026-12-07T23:55:38.206407+00:00",
   "last_seen": "2026-12-08T08:30:40.027189+00:00",
-  "protocol": "vless"
- },
- "vless|3950b45e-740d-4dca-ac95-505ec8534592@45.90.59.15:443": {
-  "config": "vless://3950b45e-740d-4dca-ac95-505ec8534592@45.90.59.15:443?security=reality&packetEncoding=xudp&sni=www.cloudflare.com&fp=firefox&flow=xtls-rprx-vision&sid=19253fae84102271&pbk=P7S4UPFlQbmiBr4txyy8NZIMTrmO3UdxyH16WBU-YzY#%40NamiraConfigs",
-  "country": "CH",
-  "first_seen": "2026-12-06T10:30:38.796388+00:00",
-  "last_seen": "2026-12-06T19:00:48.800534+00:00",
   "protocol": "vless"
  },
  "vless|3c100886-f0c3-49da-9b0d-626201511d35@sos.zompen.ir:2087": {
@@ -444,7 +430,7 @@
   "config": "vless://d321f7ae-eb2d-493e-b8fe-0d72bf37a326@178.104.236.189:8455?security=reality&sni=ads.x5.ru&pbk=Z4c6jB-9KBN0U1mcLgP_bg5PuAG_wHF7Mw8dnZScSxA&sid=802d309a6102f126&fp=firefox&flow=xtls-rprx-vision#%F0%9F%87%A9%F0%9F%87%AA%20%40NamiraConfigs",
   "country": "DE",
   "first_seen": "2026-12-08T09:00:47.147874+00:00",
-  "last_seen": "2026-12-08T19:00:43.664217+00:00",
+  "last_seen": "2026-12-08T19:30:50.333616+00:00",
   "protocol": "vless"
  },
  "vless|d5d738da-85e7-5ed0-fad0-491488c77ccf@static.237.152.62.46.clients.your-server.de:8009": {
