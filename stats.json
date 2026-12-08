@@ -1,15 +1,15 @@
 {
-  "updated_at_utc": "2026-12-08T08:30:40.031177+00:00",
+  "updated_at_utc": "2026-12-08T09:00:47.151487+00:00",
   "channels": [
     "persianvpnhub"
   ],
   "retention_hours": 48,
   "pruned_this_run": 0,
-  "total": 96,
+  "total": 97,
   "by_protocol": {
     "ss": 32,
     "trojan": 1,
-    "vless": 54,
+    "vless": 55,
     "vmess": 9
   },
   "by_country": {
@@ -18,7 +18,7 @@
     "CA": 3,
     "CH": 2,
     "CLOUDFLARE": 6,
-    "DE": 13,
+    "DE": 14,
     "ES": 1,
     "FI": 2,
     "FR": 9,
@@ -37,7 +37,7 @@
   "per_channel": {
     "persianvpnhub": {
       "posts": 20,
-      "configs": 18
+      "configs": 1
     }
   }
 }
