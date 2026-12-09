@@ -5,4 +5,3 @@ vless://948179c8-6884-4f1d-99dc-2b6c59a083eb@panel-silence.sukot-d58c2a.workers.
 vless://eae7dbe5-2ccf-46e1-88fd-dc6106c26ecf@s3.plumstatic.com:443?type=ws&path=/ws&security=tls&sni=s3.plumstatic.com#%F0%9F%8C%9F%20%40MTproxy22_v2ray
 vless://eae7dbe5-2ccf-46e1-88fd-dc6106c26ecf@upload.plumstatic.com:443?fp=chrome&path=%2Fws&security=tls&sni=upload.plumstatic.com&type=ws#%F0%9F%87%AB%F0%9F%87%B7%20%40NamiraConfigs
 vless://50414e45-4c5f-5a45-5553-843ff44251c2@172.67.149.23:2096?path=%2Fstream%2FPANEL_ZEUS%2F843ff44251c2&security=tls&host=k1zztyenuvbs.awzh8gevukos.workers.dev&fp=firefox&type=ws&sni=k1zztyenuvbs.awzh8gevukos.workers.dev#%40NamiraConfigs
-vless://eae7dbe5-2ccf-46e1-88fd-dc6106c26ecf@data.plumstatic.com:443?path=%2Fws%3Fed%23Telegram---PLANB_NET---PLANB_NET---PLANB_NET---PLANB_NET&security=tls&encryption=none&insecure=0&type=ws&allowInsecure=0&sni=data.plumstatic.com#%40flyv2ray
