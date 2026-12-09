@@ -62,6 +62,3 @@ vless://bb91dcce-035d-4759-b2d5-bd5bd63a283c@178.107.54.36:443?security=reality&
 vless://e4514801-0d5a-42ba-869f-39bd605aef9e@13.38.2.53:22222?encryption=none&security=none&type=tcp#(S103)🇨🇵t.me/PrivateVPNs
 vless://e6dfedd7-f394-4ace-9f75-147c19f9543c@rosa.mxpaystore.xyz:8443?encryption=mlkem768x25519plus.native.0rtt.wYHeR7ZiQdzkvcsZ4hMrwgd9TN-5CveTdO1bsNar1kM&host=play.google.com&headerType=http&flow=xtls-rprx-vision#%40NamiraConfigs
 vless://f536315a-16db-445b-ae94-a1f7617f1d6e@ssospsll.rovfelo.ir:999?encryption=mlkem768x25519plus.native.0rtt.RlIici644BiTPnY7vSLBfozE6rfkraoEKdAkWXyKEhQ&type=xhttp&path=%2Fssl-nobitex.ir&host=ssospsll.rovfelo.ir&mode=auto#%40NamiraConfigs
-vless://3c100886-f0c3-49da-9b0d-626201511d35@sos.zompen.ir:2087?mode=auto&pcs=3e0818a513cbaca9222e4caab62116db19a88139c57fdb34d8d4e9559378efd4&path=%2FBetForward&security=tls&encryption=none&extra=%7B%22mode%22%3A%22auto%22%2C%22xPaddingBytes%22%3A%22100-1000%22%7D&insecure=0&host=sos.zompen.ir&fp=chrome&type=xhttp&allowInsecure=0&sni=sos.zompen.ir#%40FarazV2ray%20
-vless://e4514801-0d5a-42ba-869f-39bd605aef9e@13.43.52.201:22222?encryption=none&security=none&type=tcp#(S101)🇬🇧t.me/PrivateVPNs
-vless://e4514801-0d5a-42ba-869f-39bd605aef9e@35.179.213.4:22222?encryption=none&security=none&type=tcp#(S102)🇬🇧t.me/PrivateVPNs
