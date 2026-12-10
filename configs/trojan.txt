@@ -1,2 +1,2 @@
-trojan://RYu8qCUwDP80Ts6d36977u6o0ea1qb0U@132.243.223.7:443?mode=gun&security=tls&alpn=h2&fp=firefox&type=grpc&serviceName=ajv&sni=fl.global-cdn.org#%F0%9F%87%AB%F0%9F%87%AE%20%40NamiraConfigs
 trojan://Ixtv9_2nDz2YYxxiM3Q7Xncf1OZRHSDF@46.203.233.127:8446?security=tls&alpn=http%2F1.1&insecure=0&headerType=none&fp=chrome&type=tcp&allowInsecure=0&sni=filesf1c9.static.tv-av.fun#%40appsooner%20%DA%A9%D8%A7%D9%86%D8%A7%D9%84%20%D8%AA%D9%84%DA%AF%D8%B1%D8%A7%D9%85%20%F0%9F%95%8A%EF%B8%8F
+trojan://RYu8qCUwDP80Ts6d36977u6o0ea1qb0U@132.243.223.7:443?mode=gun&security=tls&alpn=h2&fp=firefox&type=grpc&serviceName=ajv&sni=fl.global-cdn.org#%F0%9F%87%AB%F0%9F%87%AE%20%40NamiraConfigs
