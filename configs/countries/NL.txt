@@ -1,3 +1,2 @@
 vless://06285b43-b428-4512-9e49-715154406d4a@swi-mws.msemse.ru:443?security=reality&pbk=nwdK4xjPOyzJol-WvLA1IxL9hdXmOJp7W6KOXWY2yyw&fp=firefox&flow=xtls-rprx-vision&sni=swi-mws.msemse.ru&sid=eb13cdb2a5bce514#%F0%9F%87%B3%F0%9F%87%B1%20%40NamiraConfigs
 vless://1b62ebfb-0329-42c5-b26c-358c9efa8a14@nl-egl-1.opentun.net:443?security=reality&encryption=none&pbk=6B80eGvZTu3nok29MYn4INX5PGYYreEMi_Y6uuxVaBA&headerType=&type=tcp&sni=www.bing.com&sid=be7988e8&insecure=0&flow=xtls-rprx-vision#%F0%9F%8C%9F%20%40MTproxy22_v2ray
-ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTprMWRCT21PQjRvcWk3VW1wMzdhMWJR@193.29.139.198:8080#%F0%9F%8C%9F%20%40MTproxy22_v2ray

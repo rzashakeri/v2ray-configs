@@ -1,2 +1,0 @@
-vless://105a293f-a7b2-4a51-8f10-2d10c28d1a92@panel.jeprost.ir:2083?fp=chrome&pbk=llKlcNb9vVsBclt6U2Q9hhTln9jYZGuqW9-fM3s7yX8&security=reality&sid=3c2fde51018877&sni=www.samsung.com&spx=%2F5866bd37e7a93a3&support-x25519mlkem768=true#%40NamiraConfigs
-vless://48ff2b70-e180-582f-8866-d9a2edeed5f5@62.210.91.2:23576?security=reality&encryption=none&pbk=1y5h2FGWKXTJ9xLPCqPo6Mw7RxoZzh6fGkEQKNxpZ3s&host=%2F%3FTelegram---PLANB_NET---PLANB_NET---PLANB_NET---PLANB_NET&headerType=none&type=tcp&flow=xtls-rprx-vision&sni=fuck.rkn&sid=01#%E2%9A%A1%40flyv2ray
