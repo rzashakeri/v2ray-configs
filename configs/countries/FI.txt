@@ -1,1 +1,2 @@
+trojan://RYu8qCUwDP80Ts6d36977u6o0ea1qb0U@132.243.223.7:443?mode=gun&security=tls&alpn=h2&fp=firefox&type=grpc&serviceName=ajv&sni=fl.global-cdn.org#%F0%9F%87%AB%F0%9F%87%AE%20%40NamiraConfigs
 vless://a63c268c-f4e8-4811-bc22-d7b0bd30083d@koe.montago-shop.ir:80?encryption=mlkem768x25519plus.xorpub.0rtt.LsZcpRAWlPNoSYLF2IEn7Tx5uto_LfMrZtYJT5HAmAc&headerType=http&path=%2Fapi%2Fv1%2Fstream&host=graphs.4cdn.de#%40NamiraConfigs

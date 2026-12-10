@@ -1,0 +1,1 @@
+vless://34f62515-e6bf-458a-a823-09332361cc5d@155.138.156.13:8443?path=%2F%3FTelegram---PLANB_NET---PLANB_NET---PLANB_NET---PLANB_NET&security=tls&encryption=none&insecure=0&host=lfk45ky1.zibayeman.com&fp=chrome&type=ws&allowInsecure=0&sni=lfk45ky1.zibayeman.com#%40flyv2ray
