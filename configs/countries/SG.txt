@@ -1,0 +1,1 @@
+vless://54c268b2-10e4-4e5f-931d-71f3fae3ac26@www.yearn.studio:443?encryption=mlkem768x25519plus.native.0rtt.i3nEdZDcjYKq3qFFKcdWpamvo17YRV_kqDodhC6j6lw&security=tls&sni=www.yearn.studio&fp=firefox&type=httpupgrade&host=d3h.ircloud.space&path=%2Fup#Namira
