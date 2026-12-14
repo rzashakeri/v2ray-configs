@@ -1,5 +1,5 @@
-vless://f2e95f6d-5ace-40a0-a1eb-8c33f120c5c3@155.117.233.186:12032?encryption=none&type=tcp&security=reality&pbk=BgJiyaU7KC_zp7B998JjiKnq2SWC-bQ5I6yRJc_Umlc&fp=chrome&sni=www.cloudflare.com&sid=d54456&spx=%2FAyC32VprrOsMo75#main%20%28clone%292-test2
 vless://e4514801-0d5a-42ba-869f-39bd605aef9e@15.237.161.5:22223?encryption=none&security=none&type=tcp#%D8%A7%DA%AF%D9%87%20%D9%85%DB%8C%D8%AE%D9%88%D8%A7%DB%8C%20%D9%82%D8%B7%D8%B9%20%D9%86%D8%B4%DB%8C%20%D8%AC%D9%88%DB%8C%D9%86%20%D8%B4%D9%88%20%3A%20%40farsiproxy
+vless://f2e95f6d-5ace-40a0-a1eb-8c33f120c5c3@155.117.233.186:12032?encryption=none&type=tcp&security=reality&pbk=BgJiyaU7KC_zp7B998JjiKnq2SWC-bQ5I6yRJc_Umlc&fp=chrome&sni=www.cloudflare.com&sid=d54456&spx=%2FAyC32VprrOsMo75#main%20%28clone%292-test2
 trojan://39414ab36abb48c9b8e09a90ba7f1317@panel.jeprost.ir:2097?fp=chrome&pbk=9iN1Ontpn1AO02bWXZI_jiz1cKny96WvXP40XIPdKD4&security=reality&sid=9d57&sni=dl.google.com&spx=%2F5161ecb132d4065#%F0%9F%87%AB%F0%9F%87%B7%20%40NamiraConfigs
 vless://e4514801-0d5a-42ba-869f-39bd605aef9e@13.36.164.216:22222?encryption=none&security=none&type=tcp#(S104)🇨🇵t.me/PrivateVPNs
 ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@167.17.64.22:19999#0067%20%7C%20%F0%9F%87%AB%F0%9F%87%B7%20NetFreedom0%20
