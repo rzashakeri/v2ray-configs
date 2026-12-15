@@ -311,7 +311,7 @@
   "config": "vless://3c100886-f0c3-49da-9b0d-626201511d35@sos.zompen.ir:2087?mode=auto&pcs=3e0818a513cbaca9222e4caab62116db19a88139c57fdb34d8d4e9559378efd4&path=%2FBetForward%2F%3F%40MARAMBASHI---MARAMBASHI---MARAMBASHI---MARAMBASHI%3Fed%3D2048&security=tls&encryption=none&extra=%7B%22mode%22%3A%22auto%22%2C%22xPaddingBytes%22%3A%22100-1000%22%7D&insecure=0&host=sos.zompen.ir&fp=chrome&type=xhttp&allowInsecure=0&sni=sos.zompen.ir#%E2%AD%90%40lion_lion_vpn%E2%AD%90",
   "country": "IR",
   "first_seen": "2026-12-15T20:30:44.154996+00:00",
-  "last_seen": "2026-12-15T22:00:47.362895+00:00",
+  "last_seen": "2026-12-15T22:30:42.714297+00:00",
   "protocol": "vless"
  },
  "vless|43875cea-4940-4e9c-8362-b3858171968f@185.103.164.69:8010": {
@@ -346,7 +346,7 @@
   "config": "vless://54269103-6299-4578-bcd2-6e00bf22c66f@177.3.252.240:8443?flow=xtls-rprx-vision&security=reality&sni=hub.zadonat.net&pbk=SL9omNDVpeF6vWnbTPI5mN6ATl1L1eiMIKYx9XF7IVI&sid=a1ab5a56bccba12e&fp=safari#%F0%9F%87%B5%F0%9F%87%B1%20%40NamiraConfigs",
   "country": "PL",
   "first_seen": "2026-12-15T20:30:44.154996+00:00",
-  "last_seen": "2026-12-15T22:00:47.362895+00:00",
+  "last_seen": "2026-12-15T22:30:42.714297+00:00",
   "protocol": "vless"
  },
  "vless|62deeb41-1e34-49e7-9b95-a06f31adce47@80.173.69.130:8443": {
