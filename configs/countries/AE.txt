@@ -1,1 +1,2 @@
+vless://93f27e63-adb4-467f-8586-a8df48c28324@140.225.209.182:2083?path=%2Fvless-ws&security=tls&alpn=http%2F1.1&fp=firefox&type=ws&sni=speedtestmark.com#%F0%9F%87%AC%F0%9F%87%A7%20%40NamiraConfigs
 ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@151.241.19.29:19999#%F0%9F%8C%9F%20%40MTproxy22_v2ray
