@@ -1,0 +1,2 @@
+vless://6e379850-b54d-4118-81bd-c58555a0fa11@femboy.click:60026?security=reality&pbk=GJL1_YiVaseLs4jiLg-C7eXw8R6V2ZR92Sp8ZtzcgnU&fp=ios&flow=xtls-rprx-vision&sni=femboy.click&sid=5e4639323a989a51#%F0%9F%87%AB%F0%9F%87%AE%20%40NamiraConfigs
+vless://70dbe40d-1974-49ab-a293-cf6063298321@80.66.79.158:443?security=reality&encryption=none&pbk=Xvy11cxX-uOLKEGpc7l-UMGuyNDPqh7xfknjsurMs24&headerType=none&type=tcp&sni=90ac46t.msk1.safetunn.shop&sid=ec25ece1e3a2ca63#%F0%9F%8C%9F%20%40MTproxy22_v2ray

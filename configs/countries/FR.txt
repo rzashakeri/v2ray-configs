@@ -1,3 +1,4 @@
+ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@167.17.64.27:19999#%F0%9F%87%AB%F0%9F%87%B70219%20-%20NetFreedom0
 ss://MjAyMi1ibGFrZTMtY2hhY2hhMjAtcG9seTEzMDU6K1N3dXdzN212UjRwYkE2alhRTUQyak5QZzBBOXhYL096dSthSFlUTWR2Zz0@51.44.165.46:443#%40ghand_sheken
 ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTptZmhxMWtkc3V5eTU1aW5x@51.77.144.182:8080#%40ghand_sheken
 vless://e4514801-0d5a-42ba-869f-39bd605aef9e@51.44.62.97:22222?encryption=none&security=none&type=tcp#(S104)🇨🇵t.me/PrivateVPNs
