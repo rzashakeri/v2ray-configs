@@ -1,3 +1,5 @@
+vless://09826d05-8e94-42db-91e8-efb4f4e48a15@185.194.36.202:57457?flow=xtls-rprx-vision&fp=chrome&pbk=ynLuFpnv2wYRzjcwhEnyW_N0kuRKTDHYIKGdwSexy0E&security=reality&sid=d8&sni=www.amazonaws-china.com&spx=%2F4135505aa8da8fe&support-x25519mlkem768=true#Namira
+vless://7d90f043-ed7f-40c9-ac2f-352987904958@ov-germany1.09vpn.com:80?path=%2Fvless%2F&security=none&encryption=none&type=ws#%40FarazV2ray
 vless://18535741-e8b3-4b43-9348-785b55936751@ov-germany1.09vpn.com:80?path=/vless/&security=none&encryption=none&host=ov-germany1.09vpn.com&type=ws#%F0%9F%8C%9F%20%40MTproxy22_v2ray
 vless://e3861ee2-1512-496c-bd5f-c49ca2608776@91.98.98.152:443?security=reality&encryption=none&pbk=GWAB1Wid-gJl3-jfLmi_2Ab4qv_2pPEJZlnK2hNQczk&headerType=none&type=tcp&flow=xtls-rprx-vision&sni=www.asus.com&sid=158e0d07275f5969#%F0%9F%8C%9F%20%40MTproxy22_v2ray
 vless://ec602fad-a5af-4b6f-91d0-977bf97b1d2f@31.77.10.49:443?security=reality&encryption=none&pbk=Gpu6RSskXPDvAR1aCfo8BZigbsdofWjP2oP_nmq0TnE&headerType=none&type=tcp&flow=xtls-rprx-vision&sni=www.nvidia.com&sid=b7f1063a40#%F0%9F%8C%9F%20%40MTproxy22_v2ray
