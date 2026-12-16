@@ -74,4 +74,3 @@ vless://dba03ab6-b6d0-4872-b6a3-3ab136c15663@jjmamad.qevmar.ir:443?mode=packet-u
 vless://e4514801-0d5a-42ba-869f-39bd605aef9e@13.36.164.216:22222?encryption=none&security=none&type=tcp#(S104)🇨🇵t.me/PrivateVPNs
 vless://eb88de0e-3cbc-402b-b192-9c0eadb3fe1a@fi1.preghost.ir:443?alpn=h2%2Chttp%2F1.1&flow=xtls-rprx-vision&fp=chrome&security=tls&sni=fi.darkvpn.info#%F0%9F%87%AB%F0%9F%87%AE%20%40NamiraConfigs
 vmess://eyJhZGQiOiJsZXZpa28tYXQ1OTM5LnNob3BpbmdnZ2cuaXIiLCJhaWQiOiIwIiwiYWxwbiI6IiIsImZwIjoiIiwiaG9zdCI6IiIsImlkIjoiNWMwNDBmMWQtNDVkYi00M2JkLThkNDYtZTQ5NTBlNDMzNzM1IiwiaW5zZWN1cmUiOiIwIiwibmV0IjoidGNwIiwicGF0aCI6IiIsInBvcnQiOiIxMjcwIiwicHMiOiI1MCDar9uM2q8gNDkg2KohINiq2LPYqiDYsdin24zar9in2Ybwn5iNVElDS1YyQk9UQCIsInNjeSI6ImF1dG8iLCJzbmkiOiJ4bWZobHB5LmNvbSIsInRscyI6InRscyIsInR5cGUiOiJub25lIiwidiI6IjIifQ==
-ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTprMWRCT21PQjRvcWk3VW1wMzdhMWJR@82.38.31.191:8080#%F0%9F%8C%9F%20%40MTproxy22_v2ray
