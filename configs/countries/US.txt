@@ -1,3 +1,4 @@
+vless://6ee18253-0481-a3e3-9f02-f15741fae9b3@inch.crossnet.ir:443?path=/login&security=tls&alpn=http/1.1&encryption=mlkem768x25519plus.native.0rtt.9qMhM75uBymVsaqkuASsOiemtTKtGmgJOhIwmI7vpHU&host=djweh9i8ltdsj.cloudfront.net&fp=chrome&type=ws&sni=djweh9i8ltdsj.cloudfront.net#%40NamiraConfigs
 ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@66.163.123.20:19999#%F0%9F%92%8E%DB%8C%DA%A9%D9%85%D8%A7%D9%87%D9%87%2060%20%D8%AA%D9%88%D9%85%D9%86%7C%40BaleNet_robot%F0%9F%92%8E
 vless://f6e23e26-fc9d-47b5-824c-fc04c05dd8e3@144.31.179.95:2053?flow=xtls-rprx-vision&fp=chrome&pbk=f3Ooz7Yxw4QqQNxddxYG0zOewK8zullgKVTBZxR1a0Y&security=reality&sid=cc981b746a300649&sni=www.samsung.com#%F0%9F%87%B8%F0%9F%87%AA%20%40NamiraConfigs
 vless://bf2aa8a8-c42f-4c10-b4e2-0df2c2f6636b@18.66.102.79:443?security=tls&sni=d2qorpi8gjxvme.cloudfront.net&host=d2qorpi8gjxvme.cloudfront.net&fp=chrome&alpn=http%2F1.1&type=ws#%F0%9F%87%A9%F0%9F%87%AA%20%40NamiraConfigs
