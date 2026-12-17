@@ -1,2 +1,1 @@
 ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@79.127.184.104:19999#%F0%9F%8C%9F%20%40MTproxy22_v2ray
-vless://43875cea-4940-4e9c-8362-b3858171968f@185.103.164.69:8010?mode=auto&path=/xh&security=tls&alpn=h2&encryption=none&host=ch3.skskks.top&fp=chrome&type=xhttp&sni=ch3.skskks.top#🇨🇭%20@CAA_V2ray%20|%20TS
