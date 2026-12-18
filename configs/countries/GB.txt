@@ -27,6 +27,3 @@ ss://MjAyMi1ibGFrZTMtY2hhY2hhMjAtcG9seTEzMDU6Q2cyRHc0T2hkQlpocWJlTzlaVEEzZy9Hay9
 ss://MjAyMi1ibGFrZTMtY2hhY2hhMjAtcG9seTEzMDU6Q2cyRHc0T2hkQlpocWJlTzlaVEEzZy9Hay9BdnNyWVpHaEFKZUduUUl4ND0@3.9.165.141:443#%40bored_vpn
 ss://MjAyMi1ibGFrZTMtY2hhY2hhMjAtcG9seTEzMDU6Q2cyRHc0T2hkQlpocWJlTzlaVEEzZy9Hay9BdnNyWVpHaEFKZUduUUl4ND0@35.177.5.130:443#%40bored_vpn
 vmess://ew0KICAidiI6ICIyIiwNCiAgInBzIjogIiIsDQogICJhZGQiOiAidWswMWEuYW55Y28udmlwIiwNCiAgInBvcnQiOiAiNDQzIiwNCiAgImlkIjogIjkyNDJkZGIzLTRiNWMtNDUxZS04OTBhLTdkNzI5NGEyOGY4ZiIsDQogICJhaWQiOiAiMCIsDQogICJzY3kiOiAiYXV0byIsDQogICJuZXQiOiAid3MiLA0KICAidHlwZSI6ICJub25lIiwNCiAgImhvc3QiOiAid3d3LmJpbmcuY29tIiwNCiAgInBhdGgiOiAiL2NjTFMvZnNsZHNlXzE5Mi5tM3U4IiwNCiAgInRscyI6ICJ0bHMiLA0KICAic25pIjogInVrMDFhLmFueWNvLnZpcCIsDQogICJhbHBuIjogIiINCn0=
-vless://98ee4378-7ea1-4578-ba6d-c3bbe1d615bb@82.24.145.123:443?security=reality&encryption=none&pbk=6vRaxW5wgYF3lA90j71X9OWWIkLyCb7FgVz7NaitQmI&headerType=none&type=tcp&sni=ac41bet.lt1.hopnode.icu&sid=392a64e80208ccbf#%F0%9F%8C%9F%20%40MTproxy22_v2ray
-vless://e4514801-0d5a-42ba-869f-39bd605aef9e@18.168.179.41:22222?encryption=none&security=none&type=tcp#(S102)🇬🇧t.me/PrivateVPNs
-vless://e4514801-0d5a-42ba-869f-39bd605aef9e@18.169.61.133:22222?encryption=none&security=none&type=tcp#(S101)🇬🇧t.me/PrivateVPNs
