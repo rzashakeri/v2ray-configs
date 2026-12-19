@@ -1,16 +1,16 @@
 {
-  "updated_at_utc": "2026-12-19T07:30:49.810863+00:00",
+  "updated_at_utc": "2026-12-19T08:00:49.018124+00:00",
   "channels": [
     "persianvpnhub"
   ],
   "retention_hours": 48,
-  "pruned_this_run": 0,
-  "total": 156,
+  "pruned_this_run": 19,
+  "total": 137,
   "by_protocol": {
-    "ss": 65,
+    "ss": 59,
     "trojan": 3,
-    "vless": 76,
-    "vmess": 12
+    "vless": 66,
+    "vmess": 9
   },
   "by_country": {
     "AE": 2,
@@ -19,30 +19,29 @@
     "BE": 1,
     "CA": 2,
     "CH": 5,
-    "CLOUDFLARE": 14,
-    "DE": 26,
+    "CLOUDFLARE": 10,
+    "DE": 24,
     "EE": 1,
     "EG": 1,
     "ES": 1,
-    "FI": 3,
-    "FR": 8,
-    "GB": 29,
+    "FI": 2,
+    "FR": 7,
+    "GB": 27,
     "HR": 1,
     "IE": 8,
     "IR": 1,
-    "IT": 2,
+    "IT": 1,
     "JP": 1,
     "LU": 1,
     "MD": 1,
-    "NL": 20,
+    "NL": 18,
     "PL": 2,
-    "RU": 3,
+    "RU": 2,
     "SC": 1,
-    "SG": 2,
-    "SK": 3,
+    "SG": 1,
     "TR": 2,
     "UNKNOWN": 1,
-    "US": 12
+    "US": 11
   },
   "per_channel": {
     "persianvpnhub": {
