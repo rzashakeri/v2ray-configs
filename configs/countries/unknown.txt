@@ -1,1 +1,0 @@
-vless://a826b281-9c89-c441-30ea-aeaa734eff09@162.159.234.3:443?path=%2Fws&security=tls&alpn=http%2F1.1&encryption=none&insecure=0&host=mom.modernstore3.ir&fp=chrome&type=ws&allowInsecure=0&sni=mom.modernstore3.ir#%F0%9F%87%A6%F0%9F%87%BA%20c.c%40MeLoVPN_config
