@@ -1,8 +1,8 @@
-vless://bd6c11e0-0233-4fb1-ba97-8d5f16d7155f@91.107.188.129:2083?Telegram=@GozargahAzad,@GozargahAzad,@GozargahAzad,@GozargahAzad,@GozargahAzad,@GozargahAzad,@GozargahAzad&security=tls&type=ws&sni=site.check-looks.space&fp=chrome#🇩🇪%20@CAA_V2ray%20|%20TS
-ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@151.242.31.81:19999#%F0%9F%8C%9F%20%40MTproxy22_v2ray
 ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@151.242.31.198:19999#%F0%9F%8C%9F%20%40MTproxy22_v2ray
-vless://fbe22815-0718-4eae-816f-e91c67d15b54@191.217.215.228:2096?path=/cdn/v3/live&security=tls&encryption=none&insecure=0&host=st3b6e5.rumedia-cdn.com&type=ws&allowInsecure=0&sni=st3b6e5.rumedia-cdn.com#%F0%9F%8C%9F%20%40MTproxy22_v2ray
+ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@151.242.31.81:19999#%F0%9F%8C%9F%20%40MTproxy22_v2ray
+vless://bd6c11e0-0233-4fb1-ba97-8d5f16d7155f@91.107.188.129:2083?Telegram=@GozargahAzad,@GozargahAzad,@GozargahAzad,@GozargahAzad,@GozargahAzad,@GozargahAzad,@GozargahAzad&security=tls&type=ws&sni=site.check-looks.space&fp=chrome#🇩🇪%20@CAA_V2ray%20|%20TS
 vless://c9f0caa1-6365-41ee-a326-d04386bd7190@6708d19d9f.xorvia.ir:2098?security=none&encryption=mlkem768x25519plus.native.0rtt.AmSr6Ef5vyvjlY9-j0QF_hdxV-E9m9SfuxSWFaPSVWY&host=tgju.org&headerType=http&type=tcp#%F0%9F%94%B0%20%40prrofile_purple%20%28%D8%AA%D9%84%DA%AF%D8%B1%D8%A7%D9%85%29
+vless://fbe22815-0718-4eae-816f-e91c67d15b54@191.217.215.228:2096?path=/cdn/v3/live&security=tls&encryption=none&insecure=0&host=st3b6e5.rumedia-cdn.com&type=ws&allowInsecure=0&sni=st3b6e5.rumedia-cdn.com#%F0%9F%8C%9F%20%40MTproxy22_v2ray
 ss://eGNoYWNoYTIwLWlldGYtcG9seTEzMDU6NTFvcnVwZXVhanIzZTdqZg@139.162.177.117:8443#%40FarazV2ray
 vless://8758b09a-2945-4a0e-b1b1-b3bbb8d24e9a@193.36.73.118:28467?encryption=none&security=reality&sni=www.aws.amazon.com&fp=chrome&pbk=39tQdR5Ze4Iq-xaW5SKssmZ-rdRIZBC_09xcBPEAImg&sid=d34b&spx=%2F73c3176c3f298f8&type=tcp&headerType=none#%D8%AA%D9%88%20%D8%A8%DB%8C%D8%A7%20%D8%AA%D8%B3%D8%AA%20%DA%A9%D9%86%20%D8%A8%D8%AF%20%D8%A8%D9%88%D8%AF%20%D9%86%D8%AE%D8%B1%20DE%20%40Aroxenbot
 ss://eGNoYWNoYTIwLWlldGYtcG9seTEzMDU6NTFvcnVwZXVhanIzZTdqZg@139.162.177.117:443#%40FarazV2ray
