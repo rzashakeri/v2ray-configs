@@ -1,5 +1,5 @@
 {
-  "updated_at_utc": "2026-12-24T18:30:41.792972+00:00",
+  "updated_at_utc": "2026-12-24T19:00:48.206064+00:00",
   "channels": [
     "persianvpnhub"
   ],
@@ -43,7 +43,7 @@
   "per_channel": {
     "persianvpnhub": {
       "posts": 20,
-      "configs": 15
+      "configs": 0
     }
   }
 }
