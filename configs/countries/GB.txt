@@ -29,4 +29,3 @@ vless://e4514801-0d5a-42ba-869f-39bd605aef9e@13.43.225.154:22222?encryption=none
 vless://e4514801-0d5a-42ba-869f-39bd605aef9e@13.43.225.154:22223?encryption=none&security=none&type=tcp#%D8%A7%DA%AF%D9%87%20%D9%85%DB%8C%D8%AE%D9%88%D8%A7%DB%8C%20%D9%82%D8%B7%D8%B9%20%D9%86%D8%B4%DB%8C%20%D8%AC%D9%88%DB%8C%D9%86%20%D8%B4%D9%88%20%3A%20%40farsiproxy
 vless://e4514801-0d5a-42ba-869f-39bd605aef9e@13.43.225.154:22224?encryption=none&security=none&type=tcp#%D8%A7%DA%AF%D9%87%20%D9%85%DB%8C%D8%AE%D9%88%D8%A7%DB%8C%20%D9%82%D8%B7%D8%B9%20%D9%86%D8%B4%DB%8C%20%D8%AC%D9%88%DB%8C%D9%86%20%D8%B4%D9%88%20%3A%20%40farsiproxy
 vless://e4514801-0d5a-42ba-869f-39bd605aef9e@3.10.41.235:22222?encryption=none&security=none&type=tcp#(S101)🇬🇧t.me/PrivateVPNs
-ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@198.244.201.129:19999#@MigMigVPNSHOP
