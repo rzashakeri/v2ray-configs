@@ -8,4 +8,3 @@ vless://e4514801-0d5a-42ba-869f-39bd605aef9e@15.224.194.155:22222?encryption=non
 vless://e4514801-0d5a-42ba-869f-39bd605aef9e@13.37.47.220:22222?encryption=none&security=none&type=tcp#(S103)🇨🇵t.me/PrivateVPNs
 ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@91.134.82.243:19999#@MigMigVPNSHOP
 vless://e4514801-0d5a-42ba-869f-39bd605aef9e@15.236.237.9:22222?encryption=none&security=none&type=tcp#(S104)🇨🇵t.me/PrivateVPNs
-vless://e4514801-0d5a-42ba-869f-39bd605aef9e@13.39.131.225:22222?encryption=none&security=none&type=tcp#(S104)🇨🇵t.me/PrivateVPNs
