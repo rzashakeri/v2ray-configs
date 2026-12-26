@@ -1,5 +1,5 @@
-ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@64.204.147.126:19999#%F0%9F%8C%9F%20%40MTproxy22_v2ray
 ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@151.242.31.90:19999#%F0%9F%8C%9F%20%40MTproxy22_v2ray
+ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@64.204.147.126:19999#%F0%9F%8C%9F%20%40MTproxy22_v2ray
 ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@64.204.147.72:19999#%F0%9F%8C%9F%20%40MTproxy22_v2ray
 vless://74930c97-95d3-49f3-bec4-95537d57b44d@yjs5pg9hf929.dop16.com:443?security=tls&encryption=none&insecure=0&headerType=none&type=tcp&allowInsecure=0&flow=xtls-rprx-vision&sni=yjs5pg9hf929.dop16.com#%F0%9F%8C%9F%20%40MTproxy22_v2ray
 vless://5b518d0c-cf5f-4a7e-8ddd-7cbe2a981c44@95.215.32.62:443?security=reality&encryption=none&pbk=MvYOO8fQIvtwEvwXilwfhiY4Eea9qOg5tgSGo1lN8Vc&headerType=none&fp=chrome&spx=%2F&type=tcp&flow=xtls-rprx-vision&sni=www.apple.com&sid=de6d6383#%F0%9F%94%B0%20%40prrofile_purple%20%28%D8%AA%D9%84%DA%AF%D8%B1%D8%A7%D9%85%29
