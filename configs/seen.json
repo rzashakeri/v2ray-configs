@@ -111,13 +111,6 @@
   "last_seen": "2026-12-27T09:30:41.590629+00:00",
   "protocol": "ss"
  },
- "ss|y2hhy2hhmjatawv0zi1wb2x5mtmwntprmwrct21pqjrvcwk3vw1wmzdhmwjr@193.29.139.147:8080": {
-  "config": "ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTprMWRCT21PQjRvcWk3VW1wMzdhMWJR@193.29.139.147:8080#%F0%9F%8C%9F%20%40MTproxy22_v2ray",
-  "country": "NL",
-  "first_seen": "2026-12-25T11:30:58.724838+00:00",
-  "last_seen": "2026-12-25T18:01:03.742796+00:00",
-  "protocol": "ss"
- },
  "ss|y2hhy2hhmjatawv0zi1wb2x5mtmwntprmwrct21pqjrvcwk3vw1wmzdhmwjr@193.29.139.223:8080": {
   "config": "ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTprMWRCT21PQjRvcWk3VW1wMzdhMWJR@193.29.139.223:8080#BESTIIVPNBOT",
   "country": "NL",
@@ -130,13 +123,6 @@
   "country": "GB",
   "first_seen": "2026-12-26T16:30:43.688244+00:00",
   "last_seen": "2026-12-26T20:00:49.779798+00:00",
-  "protocol": "ss"
- },
- "ss|y2hhy2hhmjatawv0zi1wb2x5mtmwntprmwrct21pqjrvcwk3vw1wmzdhmwjr@82.38.31.180:8080": {
-  "config": "ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTprMWRCT21PQjRvcWk3VW1wMzdhMWJR@82.38.31.180:8080#%F0%9F%8C%9F%20%40MTproxy22_v2ray",
-  "country": "GB",
-  "first_seen": "2026-12-25T11:30:58.724838+00:00",
-  "last_seen": "2026-12-25T18:01:03.742796+00:00",
   "protocol": "ss"
  },
  "ss|y2hhy2hhmjatawv0zi1wb2x5mtmwntprmwrct21pqjrvcwk3vw1wmzdhmwjr@82.38.31.182:8080": {
@@ -209,20 +195,6 @@
   "last_seen": "2026-12-27T16:30:42.763218+00:00",
   "protocol": "ss"
  },
- "ss|y2hhy2hhmjatawv0zi1wb2x5mtmwntprmwrct21pqjrvcwk3vw1wmzdhmwjr@82.38.31.208:8080": {
-  "config": "ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTprMWRCT21PQjRvcWk3VW1wMzdhMWJR@82.38.31.208:8080#%F0%9F%8C%9F%20%40MTproxy22_v2ray",
-  "country": "GB",
-  "first_seen": "2026-12-25T11:30:58.724838+00:00",
-  "last_seen": "2026-12-25T18:01:03.742796+00:00",
-  "protocol": "ss"
- },
- "ss|y2hhy2hhmjatawv0zi1wb2x5mtmwntprmwrct21pqjrvcwk3vw1wmzdhmwjr@82.38.31.218:8080": {
-  "config": "ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTprMWRCT21PQjRvcWk3VW1wMzdhMWJR@82.38.31.218:8080#%40FarazV2ray",
-  "country": "GB",
-  "first_seen": "2026-12-25T11:30:58.724838+00:00",
-  "last_seen": "2026-12-25T18:01:03.742796+00:00",
-  "protocol": "ss"
- },
  "ss|y2hhy2hhmjatawv0zi1wb2x5mtmwntprmwrct21pqjrvcwk3vw1wmzdhmwjr@82.38.31.219:8080": {
   "config": "ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTprMWRCT21PQjRvcWk3VW1wMzdhMWJR@82.38.31.219:8080#BESTIIVPNBOT",
   "country": "GB",
@@ -258,13 +230,6 @@
   "last_seen": "2026-12-25T22:30:40.680696+00:00",
   "protocol": "ss"
  },
- "ss|ywvzlti1ni1ny206wljwz2fczud4devosvhndmhwa1pcs3o5r25xulmyzfljedlpk2eyaxdond0=@151.242.31.144:19999": {
-  "config": "ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@151.242.31.144:19999#%F0%9F%8C%9F%20%40MTproxy22_v2ray",
-  "country": "DE",
-  "first_seen": "2026-12-25T11:30:58.724838+00:00",
-  "last_seen": "2026-12-25T18:01:03.742796+00:00",
-  "protocol": "ss"
- },
  "ss|ywvzlti1ni1ny206wljwz2fczud4devosvhndmhwa1pcs3o5r25xulmyzfljedlpk2eyaxdond0=@151.242.31.180:19999": {
   "config": "ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@151.242.31.180:19999#%F0%9F%8C%9F%20%40MTproxy22_v2ray",
   "country": "DE",
@@ -276,7 +241,7 @@
   "config": "ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@151.242.31.18:19999#%F0%9F%8C%9F%20%40MTproxy22_v2ray",
   "country": "DE",
   "first_seen": "2026-12-27T17:00:49.885342+00:00",
-  "last_seen": "2026-12-27T18:00:47.989324+00:00",
+  "last_seen": "2026-12-27T18:30:41.902881+00:00",
   "protocol": "ss"
  },
  "ss|ywvzlti1ni1ny206wljwz2fczud4devosvhndmhwa1pcs3o5r25xulmyzfljedlpk2eyaxdond0=@151.242.31.90:19999": {
@@ -286,25 +251,11 @@
   "last_seen": "2026-12-26T09:00:50.012129+00:00",
   "protocol": "ss"
  },
- "ss|ywvzlti1ni1ny206wljwz2fczud4devosvhndmhwa1pcs3o5r25xulmyzfljedlpk2eyaxdond0=@158.173.197.18:19999": {
-  "config": "ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@158.173.197.18:19999#%F0%9F%8C%9F%20%40MTproxy22_v2ray",
-  "country": "EE",
-  "first_seen": "2026-12-25T11:30:58.724838+00:00",
-  "last_seen": "2026-12-25T18:01:03.742796+00:00",
-  "protocol": "ss"
- },
  "ss|ywvzlti1ni1ny206wljwz2fczud4devosvhndmhwa1pcs3o5r25xulmyzfljedlpk2eyaxdond0=@167.88.63.15:19999": {
   "config": "ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@167.88.63.15:19999#%F0%9F%87%BA%F0%9F%87%B8-0228-%20NetFreedom0",
   "country": "US",
   "first_seen": "2026-12-27T10:00:45.439538+00:00",
   "last_seen": "2026-12-27T16:30:42.763218+00:00",
-  "protocol": "ss"
- },
- "ss|ywvzlti1ni1ny206wljwz2fczud4devosvhndmhwa1pcs3o5r25xulmyzfljedlpk2eyaxdond0=@178.92.58.36:19999": {
-  "config": "ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@178.92.58.36:19999#%F0%9F%8C%9F%20%40MTproxy22_v2ray",
-  "country": "FR",
-  "first_seen": "2026-12-25T11:30:58.724838+00:00",
-  "last_seen": "2026-12-25T18:01:03.742796+00:00",
   "protocol": "ss"
  },
  "ss|ywvzlti1ni1ny206wljwz2fczud4devosvhndmhwa1pcs3o5r25xulmyzfljedlpk2eyaxdond0=@38.121.43.231:19999": {
@@ -321,32 +272,11 @@
   "last_seen": "2026-12-26T09:00:50.012129+00:00",
   "protocol": "ss"
  },
- "ss|ywvzlti1ni1ny206wljwz2fczud4devosvhndmhwa1pcs3o5r25xulmyzfljedlpk2eyaxdond0=@64.204.147.153:19999": {
-  "config": "ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@64.204.147.153:19999#%F0%9F%8C%9F%20%40MTproxy22_v2ray",
-  "country": "DE",
-  "first_seen": "2026-12-25T11:30:58.724838+00:00",
-  "last_seen": "2026-12-25T18:01:03.742796+00:00",
-  "protocol": "ss"
- },
  "ss|ywvzlti1ni1ny206wljwz2fczud4devosvhndmhwa1pcs3o5r25xulmyzfljedlpk2eyaxdond0=@64.204.147.180:19999": {
   "config": "ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@64.204.147.180:19999#%F0%9F%8C%9F%20%40MTproxy22_v2ray",
   "country": "DE",
   "first_seen": "2026-12-26T09:30:57.599520+00:00",
   "last_seen": "2026-12-26T16:00:49.694106+00:00",
-  "protocol": "ss"
- },
- "ss|ywvzlti1ni1ny206wljwz2fczud4devosvhndmhwa1pcs3o5r25xulmyzfljedlpk2eyaxdond0=@64.204.147.198:19999": {
-  "config": "ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@64.204.147.198:19999#%F0%9F%8C%9F%20%40MTproxy22_v2ray",
-  "country": "DE",
-  "first_seen": "2026-12-25T11:30:58.724838+00:00",
-  "last_seen": "2026-12-25T18:01:03.742796+00:00",
-  "protocol": "ss"
- },
- "ss|ywvzlti1ni1ny206wljwz2fczud4devosvhndmhwa1pcs3o5r25xulmyzfljedlpk2eyaxdond0=@64.204.147.234:19999": {
-  "config": "ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@64.204.147.234:19999#%F0%9F%8C%9F%20%40MTproxy22_v2ray",
-  "country": "DE",
-  "first_seen": "2026-12-25T11:30:58.724838+00:00",
-  "last_seen": "2026-12-25T18:01:03.742796+00:00",
   "protocol": "ss"
  },
  "ss|ywvzlti1ni1ny206wljwz2fczud4devosvhndmhwa1pcs3o5r25xulmyzfljedlpk2eyaxdond0=@64.204.147.252:19999": {
@@ -375,13 +305,6 @@
   "country": "US",
   "first_seen": "2026-12-27T10:00:45.439538+00:00",
   "last_seen": "2026-12-27T16:30:42.763218+00:00",
-  "protocol": "ss"
- },
- "ss|ywvzlti1ni1ny206wljwz2fczud4devosvhndmhwa1pcs3o5r25xulmyzfljedlpk2eyaxdond0=@82.153.62.108:19999": {
-  "config": "ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@82.153.62.108:19999#%F0%9F%8C%9F%20%40MTproxy22_v2ray",
-  "country": "GB",
-  "first_seen": "2026-12-25T11:30:58.724838+00:00",
-  "last_seen": "2026-12-25T18:01:03.742796+00:00",
   "protocol": "ss"
  },
  "ss|ywvzlti1ni1ny206wljwz2fczud4devosvhndmhwa1pcs3o5r25xulmyzfljedlpk2eyaxdond0=@82.153.62.136:19999": {
@@ -503,20 +426,6 @@
   "last_seen": "2026-12-25T22:30:40.680696+00:00",
   "protocol": "ss"
  },
- "vless|117a1ac9-67ed-4857-afe0-b71e36df2e1c@aws12-4383.ir-learn.com:443": {
-  "config": "vless://117a1ac9-67ed-4857-afe0-b71e36df2e1c@aws12-4383.ir-learn.com:443?path=/Cpanel/Api/Logs/key=sw7wa5hd23h6tpdg5zyyjhz29te2p1kubcufs7bati9w26sxmad21onibouzqu39&security=tls&alpn=http/1.1&encryption=none&insecure=0&fp=chrome&type=ws&allowInsecure=0&sni=aws12-4383.ir-learn.com#%F0%9F%8C%9F%20%40MTproxy22_v2ray",
-  "country": "CA",
-  "first_seen": "2026-12-25T11:30:58.724838+00:00",
-  "last_seen": "2026-12-25T18:01:03.742796+00:00",
-  "protocol": "vless"
- },
- "vless|1c796056-6d42-49c3-b266-2d71e8911fc4@fr1-tun.serviceinfo7.ir:1004": {
-  "config": "vless://1c796056-6d42-49c3-b266-2d71e8911fc4@fr1-tun.serviceinfo7.ir:1004?security=reality&encryption=none&pbk=zJStaSJao9ElkvyS4oxcSJqgFR7VH6_e1A4a2BnVGxc&host=cafeariel.ir&headerType=none&fp=chrome&type=tcp&sni=www.numberland.ir&sid=d66a90bb6137e38b#%F0%9F%87%AB%F0%9F%87%B7%20PARIS%20%28tunel%20%F0%9F%87%AE%F0%9F%87%B7%29",
-  "country": "IR",
-  "first_seen": "2026-12-25T11:30:58.724838+00:00",
-  "last_seen": "2026-12-25T18:01:03.742796+00:00",
-  "protocol": "vless"
- },
  "vless|1d00151e-a3c7-479a-877a-0aac4011c6cb@51.24.252.205:443": {
   "config": "vless://1d00151e-a3c7-479a-877a-0aac4011c6cb@51.24.252.205:443?path=%2FCpanel%2FApi%2FLogs%2Fkey%3Dsizj2d94osy1kus5vapiph9bfy63clwxsri3zj23dsowmruep9scpmv2qeuofikw&security=tls&alpn=http%2F1.1&encryption=none&insecure=0&fp=chrome&type=ws&allowInsecure=0&sni=aws94-bffb.ir-learn.com#%40bored_vpn",
   "country": "GB",
@@ -549,7 +458,7 @@
   "config": "vless://40cc9b52-25b8-4cd5-8b45-715ae26e6baf@sc-thenetherlands1.09vpn.com:80?path=%2Fvless%2F&security=&encryption=none&host=sc-thenetherlands1.09vpn.com&type=ws#%F0%9F%87%B3%F0%9F%87%B1%40FreakConfig",
   "country": "NL",
   "first_seen": "2026-12-26T09:30:57.599520+00:00",
-  "last_seen": "2026-12-27T18:00:47.989324+00:00",
+  "last_seen": "2026-12-27T18:30:41.902881+00:00",
   "protocol": "vless"
  },
  "vless|48ff2b70-e180-582f-8866-d9a2edeed5f5@51.158.206.26:23576": {
@@ -615,20 +524,6 @@
   "last_seen": "2026-12-26T23:00:47.295502+00:00",
   "protocol": "vless"
  },
- "vless|7053cfb4-ecff-486a-8ce0-75dd2c93af91@31.57.107.198:443": {
-  "config": "vless://7053cfb4-ecff-486a-8ce0-75dd2c93af91@31.57.107.198:443?security=reality&encryption=none&pbk=DmL9YlIMXws5PRuDhVsg383cgWfSBG9hfFOdmUQV-Tg&headerType=none&fp=chrome&spx=%2F3599c6c7275d923&type=tcp&flow=xtls-rprx-vision&sni=www.cloudflare.com&sid=fda41b769ee9#%40FarazV2ray",
-  "country": "LV",
-  "first_seen": "2026-12-25T11:30:58.724838+00:00",
-  "last_seen": "2026-12-25T18:01:03.742796+00:00",
-  "protocol": "vless"
- },
- "vless|717a38d0-6cf1-4e57-a550-def5d0b61927@arvancloud.ir:443": {
-  "config": "vless://717a38d0-6cf1-4e57-a550-def5d0b61927@arvancloud.ir:443?path=%2F&security=tls&alpn=h3%2Ch2%2Chttp%2F1.1&encryption=none&insecure=0&host=s4.usingtool.shop&type=ws&allowInsecure=0&sni=s4.usingtool.shop#%F0%9F%87%AB%F0%9F%87%B7%20PARIS%20%28arvan%20%F0%9F%87%AE%F0%9F%87%B7%29",
-  "country": "CLOUDFLARE",
-  "first_seen": "2026-12-25T11:30:58.724838+00:00",
-  "last_seen": "2026-12-25T18:01:03.742796+00:00",
-  "protocol": "vless"
- },
  "vless|74930c97-95d3-49f3-bec4-95537d57b44d@yjs5pg9hf929.dop16.com:443": {
   "config": "vless://74930c97-95d3-49f3-bec4-95537d57b44d@yjs5pg9hf929.dop16.com:443?security=tls&encryption=none&insecure=0&headerType=none&type=tcp&allowInsecure=0&flow=xtls-rprx-vision&sni=yjs5pg9hf929.dop16.com#%F0%9F%8C%9F%20%40MTproxy22_v2ray",
   "country": "DE",
@@ -641,13 +536,6 @@
   "country": "DE",
   "first_seen": "2026-12-27T03:00:48.673308+00:00",
   "last_seen": "2026-12-27T09:30:41.590629+00:00",
-  "protocol": "vless"
- },
- "vless|80b99b4e-4279-463b-bcf5-42ba436dcdcc@app.snapp.taxi:443": {
-  "config": "vless://80b99b4e-4279-463b-bcf5-42ba436dcdcc@app.snapp.taxi:443?path=%2F&security=tls&alpn=h3%2Ch2%2Chttp%2F1.1&encryption=none&insecure=0&host=s1.usingtool.shop&type=ws&allowInsecure=0&sni=s1.usingtool.shop#%F0%9F%87%A9%F0%9F%87%AA%20germany%20%28arvan%20%F0%9F%87%AE%F0%9F%87%B7%29",
-  "country": "CLOUDFLARE",
-  "first_seen": "2026-12-25T11:30:58.724838+00:00",
-  "last_seen": "2026-12-25T18:01:03.742796+00:00",
   "protocol": "vless"
  },
  "vless|83c0cc10-b3d8-4480-9800-4de3cdffa8fa@aws29-7363.ir-learn.com:443": {
@@ -669,13 +557,6 @@
   "country": "IE",
   "first_seen": "2026-12-26T03:00:49.129675+00:00",
   "last_seen": "2026-12-26T09:00:50.012129+00:00",
-  "protocol": "vless"
- },
- "vless|9e20b04d-5a81-4e16-b421-01e502f0aac6@57.129.132.223:80": {
-  "config": "vless://9e20b04d-5a81-4e16-b421-01e502f0aac6@57.129.132.223:80?path=/vless/&security=&encryption=none&host=google.com&type=ws#%F0%9F%8C%9F%20%40MTproxy22_v2ray",
-  "country": "GB",
-  "first_seen": "2026-12-25T11:30:58.724838+00:00",
-  "last_seen": "2026-12-25T18:01:03.742796+00:00",
   "protocol": "vless"
  },
  "vless|a152c293-96cd-403a-af32-ff9a2d6d0340@bugfreenet.outlineishere.cv:8080": {
@@ -717,7 +598,7 @@
   "config": "vless://bd6c11e0-0233-4fb1-ba97-8d5f16d7155f@188.114.97.6:2083?path=%2F&security=tls&encryption=none&insecure=0&host=site.check-looks.space&fp=chrome&type=ws&allowInsecure=0&sni=site.check-looks.space#%40FarazV2ray",
   "country": "CLOUDFLARE",
   "first_seen": "2026-12-24T23:30:39.691578+00:00",
-  "last_seen": "2026-12-27T18:00:47.989324+00:00",
+  "last_seen": "2026-12-27T18:30:41.902881+00:00",
   "protocol": "vless"
  },
  "vless|bd6c11e0-0233-4fb1-ba97-8d5f16d7155f@188.114.99.137:2083": {
@@ -776,18 +657,11 @@
   "last_seen": "2026-12-27T09:30:41.590629+00:00",
   "protocol": "vless"
  },
- "vless|e4514801-0d5a-42ba-869f-39bd605aef9e@13.38.247.144:22222": {
-  "config": "vless://e4514801-0d5a-42ba-869f-39bd605aef9e@13.38.247.144:22222?encryption=none&security=none&type=tcp#(S103)🇨🇵t.me/PrivateVPNs",
-  "country": "FR",
-  "first_seen": "2026-12-25T11:30:58.724838+00:00",
-  "last_seen": "2026-12-25T18:01:03.742796+00:00",
-  "protocol": "vless"
- },
  "vless|e4514801-0d5a-42ba-869f-39bd605aef9e@15.188.155.155:22222": {
   "config": "vless://e4514801-0d5a-42ba-869f-39bd605aef9e@15.188.155.155:22222?encryption=none&security=none&type=tcp#(S104)🇨🇵t.me/PrivateVPNs",
   "country": "FR",
   "first_seen": "2026-12-27T17:00:49.885342+00:00",
-  "last_seen": "2026-12-27T18:00:47.989324+00:00",
+  "last_seen": "2026-12-27T18:30:41.902881+00:00",
   "protocol": "vless"
  },
  "vless|e4514801-0d5a-42ba-869f-39bd605aef9e@16.60.150.227:22222": {
@@ -801,7 +675,7 @@
   "config": "vless://e4514801-0d5a-42ba-869f-39bd605aef9e@35.179.196.55:22222?encryption=none&security=none&type=tcp#(S101)🇬🇧t.me/PrivateVPNs",
   "country": "GB",
   "first_seen": "2026-12-27T17:00:49.885342+00:00",
-  "last_seen": "2026-12-27T18:00:47.989324+00:00",
+  "last_seen": "2026-12-27T18:30:41.902881+00:00",
   "protocol": "vless"
  },
  "vless|e4514801-0d5a-42ba-869f-39bd605aef9e@35.181.236.156:22222": {
@@ -815,7 +689,7 @@
   "config": "vless://e4514801-0d5a-42ba-869f-39bd605aef9e@51.200.45.31:22222?encryption=none&security=none&type=tcp#(S102)🇬🇧t.me/PrivateVPNs",
   "country": "GB",
   "first_seen": "2026-12-27T17:00:49.885342+00:00",
-  "last_seen": "2026-12-27T18:00:47.989324+00:00",
+  "last_seen": "2026-12-27T18:30:41.902881+00:00",
   "protocol": "vless"
  },
  "vless|e4514801-0d5a-42ba-869f-39bd605aef9e@52.47.141.56:22222": {
@@ -857,28 +731,28 @@
   "config": "vmess://eyJhZGQiOiIxNzguMjM5LjE1Ny40IiwiYWlkIjoiMCIsImFscG4iOiIiLCJmcCI6IiIsImhvc3QiOiIiLCJpZCI6ImM3MDk5NDllLTNlOGUtNDVlOC04ZjIxLWI2OTU3OWMyMmE2MyIsImluc2VjdXJlIjoiMCIsIm5ldCI6InRjcCIsInBhdGgiOiIiLCJwY3MiOiIiLCJwb3J0IjoiMTk5NDYiLCJwcyI6IkBib3JlZF92cG4iLCJzY3kiOiJhdXRvIiwic25pIjoiIiwidGxzIjoibm9uZSIsInR5cGUiOiJub25lIiwidiI6IjIiLCJ2Y24iOiIifQ==",
   "country": "IR",
   "first_seen": "2026-12-27T17:00:49.885342+00:00",
-  "last_seen": "2026-12-27T18:00:47.989324+00:00",
+  "last_seen": "2026-12-27T18:30:41.902881+00:00",
   "protocol": "vmess"
  },
  "vmess|23.162.200.198|f8c8dc3d-0d37-46b0-8b34-a7232882fcfe|18000": {
   "config": "vmess://eyJhZGQiOiIyMy4xNjIuMjAwLjE5OCIsImFpZCI6IjAiLCJhbHBuIjoiIiwiZnAiOiIiLCJob3N0IjoiIiwiaWQiOiJmOGM4ZGMzZC0wZDM3LTQ2YjAtOGIzNC1hNzIzMjg4MmZjZmUiLCJpbnNlY3VyZSI6IjAiLCJuZXQiOiJ0Y3AiLCJwYXRoIjoiIiwicGNzIjoiIiwicG9ydCI6IjE4MDAwIiwicHMiOiLwn4eo8J+HpkBGcmVha0NvbmZpZyIsInNjeSI6ImF1dG8iLCJzbmkiOiIiLCJ0bHMiOiIiLCJ0eXBlIjoibm9uZSIsInYiOiIyIiwidmNuIjoiIn0=",
   "country": "CA",
   "first_seen": "2026-12-25T18:30:44.314670+00:00",
-  "last_seen": "2026-12-27T18:00:47.989324+00:00",
+  "last_seen": "2026-12-27T18:30:41.902881+00:00",
   "protocol": "vmess"
  },
  "vmess|38.91.107.49|f8c8dc3d-0d37-46b0-8b34-a7232882fcfe|18000": {
   "config": "vmess://eyJhZGQiOiIzOC45MS4xMDcuNDkiLCJhaWQiOiIwIiwiYWxwbiI6IiIsImZwIjoiIiwiaG9zdCI6Ii8/VGVsZWdyYW0tLS1QTEFOQl9ORVQtLS1QTEFOQl9ORVQtLS1QTEFOQl9ORVQtLS1QTEFOQl9ORVQiLCJpZCI6ImY4YzhkYzNkLTBkMzctNDZiMC04YjM0LWE3MjMyODgyZmNmZSIsImluc2VjdXJlIjoiMCIsIm5ldCI6InRjcCIsInBhdGgiOiIiLCJwY3MiOiIiLCJwb3J0IjoiMTgwMDAiLCJwcyI6IvCfh7rwn4e4QEZyZWFrQ29uZmlnIiwic2N5IjoiYXV0byIsInNuaSI6IiIsInRscyI6IiIsInR5cGUiOiJub25lIiwidiI6IjIiLCJ2Y24iOiIifQ==",
   "country": "US",
   "first_seen": "2026-12-26T16:30:43.688244+00:00",
-  "last_seen": "2026-12-27T18:00:47.989324+00:00",
+  "last_seen": "2026-12-27T18:30:41.902881+00:00",
   "protocol": "vmess"
  },
  "vmess|57.129.132.223|a25cbf11-2908-4a1b-a3a8-9a571777dca3|80": {
   "config": "vmess://eyJhZGQiOiI1Ny4xMjkuMTMyLjIyMyIsImFpZCI6IjAiLCJhbHBuIjoiIiwiZnAiOiIiLCJob3N0IjoiNTcuMTI5LjEzMi4yMjMiLCJpZCI6ImEyNWNiZjExLTI5MDgtNGExYi1hM2E4LTlhNTcxNzc3ZGNhMyIsImluc2VjdXJlIjoiMCIsIm5ldCI6IndzIiwicGF0aCI6Ii92bWVzcy8iLCJwb3J0IjoiODAiLCJwcyI6IkBGYXJhelYycmF5Iiwic2N5IjoiYXV0byIsInNuaSI6IiIsInRscyI6IiIsInR5cGUiOiItLS0iLCJ2IjoiMiJ9",
   "country": "GB",
   "first_seen": "2026-12-27T17:00:49.885342+00:00",
-  "last_seen": "2026-12-27T18:00:47.989324+00:00",
+  "last_seen": "2026-12-27T18:30:41.902881+00:00",
   "protocol": "vmess"
  },
  "vmess|67.220.85.46|f8c8dc3d-0d37-46b0-8b34-a7232882fcfe|18000": {
@@ -902,18 +776,11 @@
   "last_seen": "2026-12-26T20:00:49.779798+00:00",
   "protocol": "vmess"
  },
- "vmess|www.windowssearchtools.com|ba1116e2-8c2f-4e3d-8e50-c954360cf970|443": {
-  "config": "vmess://eyJhZGQiOiJ3d3cud2luZG93c3NlYXJjaHRvb2xzLmNvbSIsImFpZCI6IjAiLCJhbHBuIjoiIiwiZnAiOiIiLCJob3N0Ijoid3d3LndpbmRvd3NzZWFyY2h0b29scy5jb20iLCJpZCI6ImJhMTExNmUyLThjMmYtNGUzZC04ZTUwLWM5NTQzNjBjZjk3MCIsImluc2VjdXJlIjoiMCIsIm5ldCI6IndzIiwicGF0aCI6Ii90cnV0aCIsInBvcnQiOiI0NDMiLCJwcyI6IkBGYXJhelYycmF5Iiwic2N5IjoiYXV0byIsInNuaSI6Ind3dy53aW5kb3dzc2VhcmNodG9vbHMuY29tIiwidGxzIjoidGxzIiwidHlwZSI6Ii0tLSIsInYiOiIyIn0=",
-  "country": "CLOUDFLARE",
-  "first_seen": "2026-12-24T23:30:39.691578+00:00",
-  "last_seen": "2026-12-25T18:01:03.742796+00:00",
-  "protocol": "vmess"
- },
  "vmess|wwww.speedtest.org|80be2deb-3b27-4775-9bd1-7f2a2b9c261b|443": {
   "config": "vmess://eyJhZGQiOiJ3d3d3LnNwZWVkdGVzdC5vcmciLCJhaWQiOiIwIiwiYWxwbiI6ImgzLGgyLGh0dHAvMS4xIiwiZnAiOiJpb3MiLCJob3N0Ijoid3d3LndpbmRvd3Ntc2lkb3dubG9hZHMuY29tIiwiaWQiOiI4MGJlMmRlYi0zYjI3LTQ3NzUtOWJkMS03ZjJhMmI5YzI2MWIiLCJpbnNlY3VyZSI6IjAiLCJuZXQiOiJ3cyIsInBhdGgiOiIvdHJ1dGgiLCJwY3MiOiIiLCJwb3J0IjoiNDQzIiwicHMiOiLwn4e68J+HuEBGcmVha0NvbmZpZyIsInNjeSI6ImF1dG8iLCJzbmkiOiJ3d3cud2luZG93c21zaWRvd25sb2Fkcy5jb20iLCJ0bHMiOiJ0bHMiLCJ0eXBlIjoiLS0tIiwidiI6IjIiLCJ2Y24iOiIifQ==",
   "country": "CLOUDFLARE",
   "first_seen": "2026-12-27T17:00:49.885342+00:00",
-  "last_seen": "2026-12-27T18:00:47.989324+00:00",
+  "last_seen": "2026-12-27T18:30:41.902881+00:00",
   "protocol": "vmess"
  }
 }
