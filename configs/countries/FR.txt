@@ -2,5 +2,3 @@ vless://e4514801-0d5a-42ba-869f-39bd605aef9e@13.39.143.172:22222?encryption=none
 vless://e4514801-0d5a-42ba-869f-39bd605aef9e@15.188.155.155:22222?encryption=none&security=none&type=tcp#(S104)🇨🇵t.me/PrivateVPNs
 vless://e4514801-0d5a-42ba-869f-39bd605aef9e@13.37.161.55:22222?encryption=none&security=none&type=tcp#(S104)🇨🇵t.me/PrivateVPNs
 ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpydndENlNUNTZYMElxQ1Z4aW5ra3o3@54.36.209.221:22#%F0%9F%94%B0%20%40prrofile_purple%20%28%D8%AA%D9%84%DA%AF%D8%B1%D8%A7%D9%85%29
-ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@46.105.222.156:19999#%40mehrosaboran
-vless://e4514801-0d5a-42ba-869f-39bd605aef9e@35.181.236.156:22222?encryption=none&security=none&type=tcp#(S103)🇨🇵t.me/PrivateVPNs
