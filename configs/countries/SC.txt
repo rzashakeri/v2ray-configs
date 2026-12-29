@@ -1,1 +1,0 @@
-vless://bc28780a-98a3-409f-9343-70bf2260f31e@196.240.7.7:443?security=tls&sni=bc28780a.ferrin.uk&alpn=h2&fp=chrome&type=xhttp&path=/&mode=auto#%F0%9F%A4%96%40BaleNet_robot%7C%20%D8%AA%D8%B3%D8%AA%20%D8%B1%D8%A7%DB%8C%DA%AF%D8%A7%D9%86%20%D8%A7%D8%B2%20%D8%B1%D8%A8%D8%A7%D8%AA%F0%9F%A4%96
