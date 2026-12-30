@@ -1,2 +1,4 @@
+vless://bd6c11e0-0233-4fb1-ba97-8d5f16d7155f@188.114.99.137:2083?fp=qq&host=site.check-looks.space&path=%2F%3FTelegram&security=tls&sni=site.check-looks.space&type=ws#%F0%9F%87%A9%F0%9F%87%AA%20%40NamiraConfigs
+vless://81c1be1d-631d-4ccd-8192-be5b94d891ee@banana.waldron.ir:8080?path=%2F&security=&encryption=mlkem768x25519plus.native.0rtt.q-9JU5G8qZ3ANz0caeDgtuK5vcIIeUGkTO3oz6XwG0E&host=Gt646Apxada0ZDI6C.zelmiko.ir&type=httpupgrade#%D8%A7%DA%AF%D9%87%20%D9%85%DB%8C%D8%AE%D9%88%D8%A7%DB%8C%20%D9%82%D8%B7%D8%B9%20%D9%86%D8%B4%DB%8C%20%D8%AC%D9%88%DB%8C%D9%86%20%D8%B4%D9%88%20%3A%20%40farsiproxy
+vless://65d3f9b3-d289-4a8e-9c87-90bba156de30@ld.235231.xyz:443?fp=chrome&host=ld.235231.xyz&security=tls&sni=ld.235231.xyz&type=ws#%F0%9F%87%A9%F0%9F%87%AA%20%40NamiraConfigs
 vless://5744e593-1cc8-48fa-b8ca-57cd494fe35b@104.26.0.1:2052?path=%2Frain1226&security=none&encryption=none&host=eu02.123450908.xyz&type=ws#%40FarazV2ray
-vless://bd6c11e0-0233-4fb1-ba97-8d5f16d7155f@188.114.99.137:2083?path=%2F&security=tls&encryption=none&insecure=0&host=site.check-looks.space&fp=qq&type=ws&allowInsecure=0&sni=site.check-looks.space#%40FarazV2ray
