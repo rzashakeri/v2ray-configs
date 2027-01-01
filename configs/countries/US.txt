@@ -1,6 +1,6 @@
-vless://4abc0bd1-3eac-4715-b248-c77418a0c8a1@ipv4.zedmodeonfu.cyou:443?mode=packet-up&pcs=CD6E838B9BFE31CAB8B3D5C858B0D6223FE84ECE236C1FDB281BE93C302E1E6E&path=%2FTELEGRAM--MiTiVPN--MiTiVPN--MiTiVPN--JOIN--MiTiVPN--MiTiVPN-CHANNEL--MiTiVPN%3D2048&security=tls&alpn=h2&encryption=none&insecure=0&host=jane.global.ssl.fastly.net&fp=chrome&type=xhttp&allowInsecure=0&sni=grok.com#%F0%9F%94%B0%20%40prrofile_purple%20%28%D8%AA%D9%84%DA%AF%D8%B1%D8%A7%D9%85%29
 ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@140.150.199.42:19999#%F0%9F%94%B0%20%40prrofile_purple%20%28%D8%AA%D9%84%DA%AF%D8%B1%D8%A7%D9%85%29
 ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@167.17.69.231:19999#%40FarazV2ray
+vless://4abc0bd1-3eac-4715-b248-c77418a0c8a1@ipv4.zedmodeonfu.cyou:443?mode=packet-up&pcs=CD6E838B9BFE31CAB8B3D5C858B0D6223FE84ECE236C1FDB281BE93C302E1E6E&path=%2FTELEGRAM--MiTiVPN--MiTiVPN--MiTiVPN--JOIN--MiTiVPN--MiTiVPN-CHANNEL--MiTiVPN%3D2048&security=tls&alpn=h2&encryption=none&insecure=0&host=jane.global.ssl.fastly.net&fp=chrome&type=xhttp&allowInsecure=0&sni=grok.com#%F0%9F%94%B0%20%40prrofile_purple%20%28%D8%AA%D9%84%DA%AF%D8%B1%D8%A7%D9%85%29
 ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@142.202.49.109:19999#%40FarazV2ray
 ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@172.111.36.105:19999#%40FarazV2ray
 ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@216.152.149.173:19999#%40FarazV2ray
