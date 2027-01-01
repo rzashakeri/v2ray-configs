@@ -1,10 +1,10 @@
 {
-  "updated_at_utc": "2027-01-01T20:13:00.296516+00:00",
+  "updated_at_utc": "2027-01-01T20:30:38.110561+00:00",
   "channels": [
     "persianvpnhub"
   ],
   "retention_hours": 48,
-  "pruned_this_run": 14,
+  "pruned_this_run": 0,
   "total": 142,
   "by_protocol": {
     "ss": 73,
