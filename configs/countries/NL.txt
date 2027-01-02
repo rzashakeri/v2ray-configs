@@ -8,7 +8,3 @@ vless://9f6cb107-93db-4b1a-baf8-8b557d9f0921@leviko-nl1622.shopingggg.ir:443?sec
 ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@89.222.112.210:19999#%F0%9F%8C%9F%20%40MTproxy22_v2ray
 vless://cda0862a-0f87-4be9-8ed8-1d0c9e382839@164.37.224.249:443?security=reality&sni=80cb66x.nl13.h1clayd.click&fp=chrome&pbk=jhVdP7NFUaEXGfrmOqJlMCHTvqn3fymbzPfPT6NO4i0&sid=f72d4a2c7cbbacb1&type=xhttp&path=/d610f026b146&mode=auto#%E2%9A%A1%40BaleNet%20%7C%20%DA%86%D9%86%D9%84%20%DA%A9%D8%A7%D9%86%D9%81%DB%8C%DA%AF%20%D8%B1%D8%A7%DB%8C%DA%AF%D8%A7%D9%86%E2%9A%A1%EF%B8%8F
 vless://45e66283-51ea-4184-8104-bef27b73b989@82.24.145.119:443?security=reality&sni=a67a39g.us14.garnetvale.icu&fp=firefox&pbk=S7fbBSpzx7IBASkiG15eWBL1yMFD-P40jFsD-VRduxs&sid=28b99a1914c6d218&type=grpc&serviceName=27275890f08a&packetEncoding=xudp#Namira
-ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@89.222.112.201:19999#%40flyv2ray
-ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@89.222.112.206:19999#%40flyv2ray
-ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@leviko-nl1782.shopingggg.ir:19999#%40flyv2ray
-ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@leviko-nl8644.shopingggg.ir:19999#%40flyv2ray
